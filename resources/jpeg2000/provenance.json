@@ -1,0 +1,20 @@
+{
+  "source": "Mozilla PDF.js",
+  "revision": "ce87167432819f85df49b6b16c7a78556e9a4ee0",
+  "path": "src/core/jpx.js",
+  "url": "https://raw.githubusercontent.com/mozilla/pdf.js/ce87167432819f85df49b6b16c7a78556e9a4ee0/src/core/jpx.js",
+  "sha256": "4a7d4f1143ef35eed12e18658015c4464fded19aee88833c0ba8c668eef29a3a",
+  "bytes": 76342,
+  "license": "Apache-2.0",
+  "adaptedObjects": [
+    "Jpeg2000/BitModel.php"
+  ],
+  "sharedArithmeticProvenance": "../arithmetic/provenance.json",
+  "independentOracle": {
+    "repository": "https://github.com/uclouvain/openjpeg",
+    "version": "2.5.4",
+    "revision": "6c4a29b00211eb0430fa0e5e890f1ce5c80f409f",
+    "scope": "External test-only encoder and decoder; no production dependency."
+  },
+  "validation": "tests/Fixtures/jpx/manifest.json distinguishes independent decoding, encoder-only comparisons and normative vectors."
+}

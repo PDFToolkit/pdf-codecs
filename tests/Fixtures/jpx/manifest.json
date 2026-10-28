@@ -1,0 +1,1355 @@
+{
+  "schemaVersion": 1,
+  "openjpeg": {
+    "version": "2.5.4",
+    "revision": "6c4a29b00211eb0430fa0e5e890f1ce5c80f409f"
+  },
+  "iccFixture": {
+    "file": "../jpx-gray.icc",
+    "sha256": "a5b596487c1ecb3b99141141427e6584d63252921a2cc36d8a717d7643414aab",
+    "generator": "LittleCMS cmsCreateGrayProfile, D50 xy 0.3457/0.3585, gamma2.2; creation date fixed 2026-10-28; no third-party profile"
+  },
+  "cases": [
+    {
+      "file": "precision-1-signed-0.jp2",
+      "sha256": "07389d71ced66d329eb1d09923da5822a18240dcf2b39953c555ffddf94420ac",
+      "bytes": 270,
+      "expected": "precision-1-signed-0.jp2.json",
+      "expectedSha256": "922c31e45eb701332f022438822d6fb2d17eca32081188c45b93a3d6b286b13f",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-1",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-1-signed-1.jp2",
+      "sha256": "94c1f4b0b71b1183558d6addad0f72474048beda845f4475561ba82db4ba83a2",
+      "bytes": 270,
+      "expected": "precision-1-signed-1.jp2.json",
+      "expectedSha256": "f782664836d5b8280aa2c186c46db29293ee66c034ebbbbcd70893c1fef4ed60",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-1",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-2-signed-0.jp2",
+      "sha256": "e1ededb62cfcafa477ffd02573387a38e2e627702a9256356c8984c33c6c343f",
+      "bytes": 378,
+      "expected": "precision-2-signed-0.jp2.json",
+      "expectedSha256": "5d3f9239d87a715b786ac314c9fc349632767706774b0fea28af780006688a69",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-2",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-2-signed-1.jp2",
+      "sha256": "aa5c954ede1ebf6a54b8514ee4774f5b80cc97b4331bf34d1b8f86e1b416084b",
+      "bytes": 378,
+      "expected": "precision-2-signed-1.jp2.json",
+      "expectedSha256": "72be451207eac9c552d924220c8dbdeee34c056fad3430c15355c9e3d28b96ea",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-2",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-4-signed-0.jp2",
+      "sha256": "b230ab30c2acb682aecb2748d06b3ec7dbc68abc6a8e62b059756b0866f90345",
+      "bytes": 841,
+      "expected": "precision-4-signed-0.jp2.json",
+      "expectedSha256": "0b4bca7d2021ea6c3a4ca5455d16a1ad0acac86f4e239651f11bf9fb81dbfe47",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-4",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-4-signed-1.jp2",
+      "sha256": "f404124f4e5239f012f584e34a0c75e3452f33db244cb1676c43c69787ddf477",
+      "bytes": 841,
+      "expected": "precision-4-signed-1.jp2.json",
+      "expectedSha256": "b0fbecfc23eaa9aa3123436c79c6d4f0e7471639f54726a6653e493277a23b69",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-4",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-8-signed-0.jp2",
+      "sha256": "b6c26ebf4f1fd513818fd4cdf3d31cbf6ca6dd7bdf045b51a06ec7faddf610b4",
+      "bytes": 1097,
+      "expected": "precision-8-signed-0.jp2.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-8-signed-1.jp2",
+      "sha256": "b056c2758a0d151ec27e3de4c1292540ad4835502d048a42b51d35f850f85ed0",
+      "bytes": 1097,
+      "expected": "precision-8-signed-1.jp2.json",
+      "expectedSha256": "0bd9d3200400575eb9ef75da693d145085f6eeabe38e116f188718bdd3e03fd8",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-12-signed-0.jp2",
+      "sha256": "d960244b1a6737726a554c7e1482955f11b0bbab07c61b377447368c990b16d6",
+      "bytes": 1216,
+      "expected": "precision-12-signed-0.jp2.json",
+      "expectedSha256": "05e305866ff543bab55244c4429613e762de5ad1c06f9d3be36a0daa3da10b19",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-12",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-12-signed-1.jp2",
+      "sha256": "a74c815872dd151687ec7776fb1529fe9b93e4b0821384375a862b422596595f",
+      "bytes": 1216,
+      "expected": "precision-12-signed-1.jp2.json",
+      "expectedSha256": "4d72825438b9aad54a0b52b73da8c26c08e1a16f9be1efd5f76cb1c11248b73e",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-12",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-16-signed-0.jp2",
+      "sha256": "aebb1b29c6c5fdc7dda2f7901ae89d1bf578380d1e2e09068fde1188dc87e846",
+      "bytes": 1284,
+      "expected": "precision-16-signed-0.jp2.json",
+      "expectedSha256": "1cb053e08b3079c28029bbe962075005cd491ba84ec05ff0eebdca6ce7e5591a",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-16",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-16-signed-1.jp2",
+      "sha256": "4bcf0948da79b874d829135ffcd361480ad00dc594405bdbb1b7d89b3e5c12a0",
+      "bytes": 1284,
+      "expected": "precision-16-signed-1.jp2.json",
+      "expectedSha256": "e01366d478f9df01d5a604dfed092f89f369d47d2dfc6057fb5fae0ef69d961b",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-16",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-24-signed-0.jp2",
+      "sha256": "888cd4ffa780e7693f2df863cce643e7a668aab81a22d5fbb599b568a3e62584",
+      "bytes": 655,
+      "expected": "precision-24-signed-0.jp2.json",
+      "expectedSha256": "d904f93f63fbdf815ee3807d59d93b9fd4a009f8d378236cd344ce2a0a932550",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-24",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-24-signed-1.jp2",
+      "sha256": "2eb16dc1268ca193dcae3c4d16a03f11ad77f0d99f2314b0575154a128cc41ff",
+      "bytes": 655,
+      "expected": "precision-24-signed-1.jp2.json",
+      "expectedSha256": "f97f819387c1570efe806434bfef4c40c715ac4b9a162fbbd97e7fb7aaae7403",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-24",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-31-signed-0.jp2",
+      "sha256": "a6dc10b7a418e5689d6c47eef1614ad2c8086e29c3d02e4dbe7eb48d8c3909dc",
+      "bytes": 3517,
+      "expected": "precision-31-signed-0.jp2.json",
+      "expectedSha256": "8be817301637c65cc21b8c720d38fed550e19d434d6c1b7ecc7de9035dc2dbea",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-31",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "precision-31-signed-1.jp2",
+      "sha256": "24a408a312311e7fc0b0a351066c25568562359808b487a6f2b5d0c08ed37ea4",
+      "bytes": 3517,
+      "expected": "precision-31-signed-1.jp2.json",
+      "expectedSha256": "9616c994ca4dcb68e6433ec9c20e7d9b193c02a727b6be3ac45647a6d99579cc",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-31",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "block-style-1.j2k",
+      "sha256": "fb815e41b8357a84540cd6b27d075d667ae5196f7dc10dbe49c5febb8fa24b55",
+      "bytes": 1668,
+      "expected": "block-style-1.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-1",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "block-style-2.j2k",
+      "sha256": "622f6ca6fe9f5333011e439915afac4f4736d431cee4db12998913b74154032e",
+      "bytes": 1038,
+      "expected": "block-style-2.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-2",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "block-style-4.j2k",
+      "sha256": "85c864bfa23193fe457854c5568d4fa9340ebc17306377f6450b3213369397d4",
+      "bytes": 1863,
+      "expected": "block-style-4.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-4",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "block-style-8.j2k",
+      "sha256": "3b028f1d43cf2e4f73b9a5f767d2203a8d09523427c26cb8baadb168f9aef288",
+      "bytes": 1012,
+      "expected": "block-style-8.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-8",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "block-style-16.j2k",
+      "sha256": "6c397f99c8e2e1cf1135070e011b1e0dcfa388a1ce141a6627a5e534e393762a",
+      "bytes": 1014,
+      "expected": "block-style-16.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-16",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "block-style-32.j2k",
+      "sha256": "bfd4c34b4088a03163d3410789e3739904b1e22fc91961ce0395972e7f0a9f95",
+      "bytes": 1118,
+      "expected": "block-style-32.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-32",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "block-style-63.j2k",
+      "sha256": "b2b1a690c406644a3630e130dffc60ed3fe3a7ef2ca22191a5841c84b336bda2",
+      "bytes": 1936,
+      "expected": "block-style-63.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-63",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "progression-0.j2k",
+      "sha256": "dcb4f80cda104679a65e20478c211f08502d27a26b0e8ca10724c006c77471a4",
+      "bytes": 1598,
+      "expected": "progression-0.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "progression-1.j2k",
+      "sha256": "1aadc50fe8a3941996bf422e0488afdcfed4ae6cf1f314d70cf07593f62bd065",
+      "bytes": 1598,
+      "expected": "progression-1.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-1"
+      ]
+    },
+    {
+      "file": "progression-2.j2k",
+      "sha256": "ea9029a683f995641ab659b49c3bca085c5fe890c96d65c748db50f82ee5940e",
+      "bytes": 1598,
+      "expected": "progression-2.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-2"
+      ]
+    },
+    {
+      "file": "progression-3.j2k",
+      "sha256": "645dbe627bbacf4f5e9d583d465e6f6165618470a8ce33fc50084048b8696a06",
+      "bytes": 1598,
+      "expected": "progression-3.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-3"
+      ]
+    },
+    {
+      "file": "progression-4.j2k",
+      "sha256": "780aeca82103ec8cdddb35f556759155f99d0512e18cae26995508c5e637cbc5",
+      "bytes": 1598,
+      "expected": "progression-4.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-4"
+      ]
+    },
+    {
+      "file": "odd-origin.j2k",
+      "sha256": "7fe4e4d24c489a3aaa9fa9897ed8550f8e484ca2c01f4a049a84415d74898297",
+      "bytes": 1360,
+      "expected": "odd-origin.j2k.json",
+      "expectedSha256": "460e576d593c54aa892277513aa40f813c0fe76b7d310d465573c29450dc5dc2",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "small-odd-origin.j2k",
+      "sha256": "b2b21ab21309b999946d2b1faf80860ecec4262f83b8aacd5ca88e4db39126f7",
+      "bytes": 150,
+      "expected": "small-odd-origin.j2k.json",
+      "expectedSha256": "a9ebf648711de5f52a287c8b2eb93de45c4cc75ed41470d3f87ed321b57aa43f",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "sop-eph.j2k",
+      "sha256": "fe1fc346a86f1bab0e251eff536f8d9f981e68372c663d31ec1ce447273ca63a",
+      "bytes": 2022,
+      "expected": "sop-eph.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "tile-parts.j2k",
+      "sha256": "91d9c8b5ee825a4887582919045d0c1f5723626a6976d7de7706a8d34b0e5576",
+      "bytes": 1133,
+      "expected": "tile-parts.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "poc.j2k",
+      "sha256": "69efa04ecdb7979ea3f8df44da95952976ca5ed6f2d6d3c6dbd6bb8fba3d5cec",
+      "bytes": 1382,
+      "expected": "poc.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "poc-tile-parts.j2k",
+      "sha256": "5a5bbf4aa15a375e4b31de015cf785a1584f27a0e05c23fcb81a1f8ae0701cb4",
+      "bytes": 1144,
+      "expected": "poc-tile-parts.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Normative identity POC applied in a later tile part; original decoded samples",
+      "tolerance": 0,
+      "features": [
+        "POC",
+        "tile-parts"
+      ]
+    },
+    {
+      "file": "roi-12.j2k",
+      "sha256": "ec490f37ecc45a6773e8954d21337d530ca79cb381c5ea5e11287de15b52327c",
+      "bytes": 1019,
+      "expected": "roi-12.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "roi-255.j2k",
+      "sha256": "bd4810dde400dc273e818253588c4893e7243d1d4df321bb11ca30b461fd5b6c",
+      "bytes": 1019,
+      "expected": "roi-255.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 encode; original samples",
+      "tolerance": 0,
+      "features": [
+        "roi-255"
+      ]
+    },
+    {
+      "file": "rgb-reversible.j2k",
+      "sha256": "8170d9d3eeee1bee4c4429b09ebb7e7a998ed995de98a5213d073bb5b189cce1",
+      "bytes": 3019,
+      "expected": "rgb-reversible.j2k.json",
+      "expectedSha256": "3fb744ccad79f424cfb66b82b7733055de09f8a4aa73e655204a79a2674abc4c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "rgb-8.jp2",
+      "sha256": "d250fcaaa4107e2432c6d153e56487709c5f369f331845f05b2f360d96f7462e",
+      "bytes": 3104,
+      "expected": "rgb-8.jp2.json",
+      "expectedSha256": "3fb744ccad79f424cfb66b82b7733055de09f8a4aa73e655204a79a2674abc4c",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "rgb-16.jp2",
+      "sha256": "5a8296864e58b23d483d69b119c11b468f1009c1c45fdf6bc468ed49201e94fc",
+      "bytes": 3599,
+      "expected": "rgb-16.jp2.json",
+      "expectedSha256": "4c3b2a6c41867daf6e1396200b814977d9278e812310d00490acb425c1be6db5",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-16",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "rgb-irreversible.j2k",
+      "sha256": "5a8cddba564be2699e3d499d10caeaa5a21ebf924762e2a9cdeaaaee2c93cdb2",
+      "bytes": 3724,
+      "expected": "rgb-irreversible.j2k.json",
+      "expectedSha256": "a6a227588c7c7174a27a2350583c9728bf185f43dc09430037bc707cf9fb35c9",
+      "oracle": "OpenJPEG 2.5.4 decode",
+      "tolerance": 1,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "gray-irreversible.j2k",
+      "sha256": "b1efbb0fb429fb66db2f35482c46b7c0b83c515618804632bde9c02f6e647971",
+      "bytes": 1413,
+      "expected": "gray-irreversible.j2k.json",
+      "expectedSha256": "63898d51796cb37c63e54d3776a3c86a900ac90f9eaea423177b4f3e5514528a",
+      "oracle": "OpenJPEG 2.5.4 decode",
+      "tolerance": 1,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "scalar-derived.j2k",
+      "sha256": "1b8048bb46afe59e4020b658c6b6fb116242cf0e3921afcd81ccea578af0748e",
+      "bytes": 1401,
+      "expected": "scalar-derived.j2k.json",
+      "expectedSha256": "dae8d98952ff3a52e973e81a6185a5b6d7076711ace01f660a9a2a600078443b",
+      "oracle": "OpenJPEG 2.5.4 decode; normative scalar-derived quantization declaration",
+      "tolerance": 1,
+      "features": [
+        "scalar-derived",
+        "9/7"
+      ]
+    },
+    {
+      "file": "mixed-component-depths.jp2",
+      "sha256": "1420c16853eef920762326ef1aad36deb27dfde8f07b8f8aa5a8b4c4d3faa9b8",
+      "bytes": 4019,
+      "expected": "mixed-component-depths.jp2.json",
+      "expectedSha256": "f56cb3d6b28e41a0a261d5ebadcfab08ef0c04d95f22fe89ed4661e2ed6bd607",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "subsampled-odd-origin.j2k",
+      "sha256": "6ec6fb9a83436f4de9c6ea62a261c4b82b30da80c9e71d7c24d15b18ef700a23",
+      "bytes": 2943,
+      "expected": "subsampled-odd-origin.j2k.json",
+      "expectedSha256": "cbbb380110ba7ffe2aa6fadee6aa07311a43817d062accfd4e56dfc9ad0fed23",
+      "oracle": "OpenJPEG 2.5.4 decode",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-2"
+      ]
+    },
+    {
+      "file": "four-components.j2k",
+      "sha256": "878bde994bcdc6d85414df7ef4575cd13124c6afc62037d1db7f6f05b262dbfa",
+      "bytes": 3699,
+      "expected": "four-components.j2k.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-0",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "matrix-baseline.j2k",
+      "sha256": "b64907a6494fad834b70a61756362a58528b3e8d51e96b640d8d94ef5983a5c6",
+      "bytes": 3830,
+      "expected": "matrix-baseline.j2k.json",
+      "expectedSha256": "b58d7a12d415b978b1641f803e9dcfbf73b519bf87f59cf5087d1a27fea855c9",
+      "oracle": "Normative T.801 J.3.1.1.1 and Cor.4; independent Python matrix",
+      "tolerance": 0,
+      "features": [
+        "MCT",
+        "MCC-index-zero",
+        "MCO",
+        "CBD",
+        "float32",
+        "float64"
+      ]
+    },
+    {
+      "file": "matrix-baseline.jpx",
+      "sha256": "cd2987d39b1e320b944c4560abed081b2c4db2901e26f1394a93b113c49cef85",
+      "bytes": 3990,
+      "expected": "matrix-baseline.jpx.json",
+      "expectedSha256": "b58d7a12d415b978b1641f803e9dcfbf73b519bf87f59cf5087d1a27fea855c9",
+      "oracle": "Normative JPX baseline container and independent matrix equation",
+      "tolerance": 0,
+      "features": [
+        "MCT",
+        "JPX",
+        "CBD"
+      ]
+    },
+    {
+      "file": "matrix-integer.j2k",
+      "sha256": "034acb05a3db7fda994ef6292cb477e4ec4b9449c888774265011bbb47002651",
+      "bytes": 3794,
+      "expected": "matrix-integer.j2k.json",
+      "expectedSha256": "3fb744ccad79f424cfb66b82b7733055de09f8a4aa73e655204a79a2674abc4c",
+      "oracle": "Normative T.801 J.3.1.1.1 identity matrix with integer arrays",
+      "tolerance": 0,
+      "features": [
+        "MCT",
+        "int16",
+        "int32"
+      ]
+    },
+    {
+      "file": "nonlinearity-override-component-first.j2k",
+      "sha256": "832efba077a3e25aa85c19f11065a81c77c2c22b3d3e9f034ee7cd80a763a294",
+      "bytes": 3730,
+      "expected": "nonlinearity-override-component-first.j2k.json",
+      "expectedSha256": "53d72a3ec9ca1d4abfb4f7c3f52f1d600a18326a4dcacd452931acafe358b539",
+      "oracle": "Normative T.801 A.3.10 tile non-linearity precedence",
+      "tolerance": 0,
+      "features": [
+        "NLT",
+        "component-override",
+        "tile-header-order"
+      ]
+    },
+    {
+      "file": "nonlinearity-override-default-first.j2k",
+      "sha256": "20f6949f8c8d6c6342b9ee044fdc5ff269cceb1e1adec3f39430db40be67321e",
+      "bytes": 3730,
+      "expected": "nonlinearity-override-default-first.j2k.json",
+      "expectedSha256": "53d72a3ec9ca1d4abfb4f7c3f52f1d600a18326a4dcacd452931acafe358b539",
+      "oracle": "Normative T.801 A.3.10 tile non-linearity precedence",
+      "tolerance": 0,
+      "features": [
+        "NLT",
+        "component-override",
+        "tile-header-order"
+      ]
+    },
+    {
+      "file": "override-component-first.j2k",
+      "sha256": "f9ee47152a0c57822a0e6914a6ae28cd8845961a93f2807179454d8f707fc6b2",
+      "bytes": 3821,
+      "expected": "override-component-first.j2k.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Normative T.800 A.6.1/A.6.4 override precedence; original decoded samples",
+      "tolerance": 0,
+      "features": [
+        "COC",
+        "QCC",
+        "tile-header-order"
+      ]
+    },
+    {
+      "file": "override-default-first.j2k",
+      "sha256": "28ae078da16d4224e70dea77dab62ea2d77edd2dca8376a0bb7b3be6243cee6c",
+      "bytes": 3821,
+      "expected": "override-default-first.j2k.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Normative T.800 A.6.1/A.6.4 override precedence; original decoded samples",
+      "tolerance": 0,
+      "features": [
+        "COC",
+        "QCC",
+        "tile-header-order"
+      ]
+    },
+    {
+      "file": "override-main-components.j2k",
+      "sha256": "ae13f95f63f42a73e7a68d72777e64787feab323a6eb940b1e72aafc6b7b28ec",
+      "bytes": 3821,
+      "expected": "override-main-components.j2k.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Normative T.800 A.6.1/A.6.4 tile defaults override main components",
+      "tolerance": 0,
+      "features": [
+        "COC",
+        "QCC",
+        "inheritance"
+      ]
+    },
+    {
+      "file": "poc-before-cod.j2k",
+      "sha256": "fb92852ce5872e2aef0fb27d61614728e1cdb57a98da60ec9cca45855b17247a",
+      "bytes": 3710,
+      "expected": "poc-before-cod.j2k.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Normative T.800 A.3 functional marker order independent of COD",
+      "tolerance": 0,
+      "features": [
+        "POC",
+        "header-order"
+      ]
+    },
+    {
+      "file": "unknown-main-markers.j2k",
+      "sha256": "707c0a3ebd6cc7d7d18f6c1a8e10d0f198e430bbb68da0f9e436d3202e3e57b4",
+      "bytes": 3727,
+      "expected": "unknown-main-markers.j2k.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Normative T.800 A.1 unknown marker discard without changing packet bytes",
+      "tolerance": 0,
+      "features": [
+        "unknown-marker",
+        "reserved-marker"
+      ]
+    },
+    {
+      "file": "unknown-tile-markers.j2k",
+      "sha256": "5a0ae3b8fb4d1f9b5e8bace27ccdd09e66ecc35713267ae00d54ee4054e9b92f",
+      "bytes": 3727,
+      "expected": "unknown-tile-markers.j2k.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Normative T.800 A.1 unknown tile-header marker discard",
+      "tolerance": 0,
+      "features": [
+        "unknown-marker",
+        "reserved-marker"
+      ]
+    },
+    {
+      "file": "nonlinearity-gamma.j2k",
+      "sha256": "564bbcfade192acf6cdea36cc8d079f302abf4f4b3ccf22c48b664144c5796f4",
+      "bytes": 1035,
+      "expected": "nonlinearity-gamma.j2k.json",
+      "expectedSha256": "33824be48dfb701b99a741d37ca95b5a30e210d23e4465771c4ed028ffcacc1f",
+      "oracle": "Normative T.801 K.2 and Cor.4; independent Python scalar equation",
+      "tolerance": 0,
+      "features": [
+        "NLT",
+        "gamma"
+      ]
+    },
+    {
+      "file": "nonlinearity-lut.j2k",
+      "sha256": "99b556b5482ab5c94900a974cc664354a702b11cbf98411ab15cf98016f7d9a2",
+      "bytes": 1034,
+      "expected": "nonlinearity-lut.j2k.json",
+      "expectedSha256": "320155e48f4a3953ecbafb1ee5789d673a2a80edc1ec4a3c80f2731b58ded140",
+      "oracle": "Normative T.801 K.2 and Cor.4; independent Python scalar equation",
+      "tolerance": 0,
+      "features": [
+        "NLT",
+        "lut"
+      ]
+    },
+    {
+      "file": "nonlinearity-gamma-signed.j2k",
+      "sha256": "72f3d6c96b4aed96123ed684b7391cec644bb0e74f705968f80f820c51e56cf1",
+      "bytes": 1035,
+      "expected": "nonlinearity-gamma-signed.j2k.json",
+      "expectedSha256": "5a1ee7711bbc1f8c9e36832d420b550be627fae56488c1450e7fd65b743f8739",
+      "oracle": "Normative T.801 K.2 and Cor.4; independent Python scalar equation",
+      "tolerance": 0,
+      "features": [
+        "NLT",
+        "gamma"
+      ]
+    },
+    {
+      "file": "nonlinearity-lut-signed.j2k",
+      "sha256": "e18fe81de988b95208a6433aad4e4cac2d7d5de44e81592dc4efe7b9ad6448a2",
+      "bytes": 1034,
+      "expected": "nonlinearity-lut-signed.j2k.json",
+      "expectedSha256": "865e6a28f3725434750a5e991c57250a7186a029069e03fb06ac52ce63dc1449",
+      "oracle": "Normative T.801 K.2 and Cor.4; independent Python scalar equation",
+      "tolerance": 0,
+      "features": [
+        "NLT",
+        "lut"
+      ]
+    },
+    {
+      "file": "precision-seed.j2k",
+      "sha256": "1109e5632dbca3079cd82d212beb2f467505c7c7399def780f232c0e1d17ac8e",
+      "bytes": 1280,
+      "expected": "precision-seed.j2k.json",
+      "expectedSha256": "0bd9d3200400575eb9ef75da693d145085f6eeabe38e116f188718bdd3e03fd8",
+      "oracle": "OpenJPEG 2.5.4 decode; lossless input comparison",
+      "tolerance": 0,
+      "features": [
+        "precision-8",
+        "signed-1",
+        "block-style-0",
+        "progression-0"
+      ]
+    },
+    {
+      "file": "normative-precision-32-signed-0.j2k",
+      "sha256": "6d626986be60e00b92a7e1d944de7a66ab0069bd1332c3b5433292e567d7b5d8",
+      "bytes": 1280,
+      "expected": "normative-precision-32-signed-0.j2k.json",
+      "expectedSha256": "be86d1706f6de275e0847a5d8209b5deceea298ce17f247c6e0fda7ac6940e48",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-32",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-32-signed-1.j2k",
+      "sha256": "175dd8e52218edd1ffcd87a3a6296e2edc8c8254f8a0c8b43cfd5908bb2e7432",
+      "bytes": 1280,
+      "expected": "normative-precision-32-signed-1.j2k.json",
+      "expectedSha256": "636d4d87f04b18f41ccacdd8b3285c97db71aa69ccefa8c1d125679b144560c0",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-32",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-33-signed-0.j2k",
+      "sha256": "44ccea005454456f84a5a1e46d11cdf2d180e3a2815fd91eacf8cc71fe818374",
+      "bytes": 1280,
+      "expected": "normative-precision-33-signed-0.j2k.json",
+      "expectedSha256": "6eb0b5ccb640e6df98a49a52516ef401536bc7b667779cfe7399ea79f8c2065c",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-33",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-33-signed-1.j2k",
+      "sha256": "479470cc4dea6216c3c83dc735ffce9e407660c754e928b9d8f4187c4f5993b2",
+      "bytes": 1280,
+      "expected": "normative-precision-33-signed-1.j2k.json",
+      "expectedSha256": "13714a17f273809a7b53ea6cf22120f04dac08c0daeab163c28160daeabbd0b7",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-33",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-34-signed-0.j2k",
+      "sha256": "32b2e25f75ba1a999f0b8a2943ec1e829815390b5bd5921829733780ea4d5904",
+      "bytes": 1280,
+      "expected": "normative-precision-34-signed-0.j2k.json",
+      "expectedSha256": "a29e8018a4d3fef12baea845cca71b71057a7cdb85e2af9d7de434d9db0ec1e4",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-34",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-34-signed-1.j2k",
+      "sha256": "3d9ce7b600c9833f99443fd57fe4795ca6976ad5417cf0db54220e0450ba53e2",
+      "bytes": 1280,
+      "expected": "normative-precision-34-signed-1.j2k.json",
+      "expectedSha256": "a7ba344eb440ac53d72ec48073692bca30095aff15b478a7e4bdf23812139e1a",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-34",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-35-signed-0.j2k",
+      "sha256": "644bc8278282291f81aaf88840f58d96648f2e1c1332a3edf36a203e110f5d9d",
+      "bytes": 1280,
+      "expected": "normative-precision-35-signed-0.j2k.json",
+      "expectedSha256": "1411a83d953c99e86f45edf56cd52870916b46282305cefa0e9173edf63d498c",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-35",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-35-signed-1.j2k",
+      "sha256": "3f45f988efe48385d4e56679814c1616e87922dffcc2ae225c025e4ab26182e5",
+      "bytes": 1280,
+      "expected": "normative-precision-35-signed-1.j2k.json",
+      "expectedSha256": "883e0c7783033520a35f67f02d58abc2988fbe00810c20252850aad3d46f9937",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-35",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-36-signed-0.j2k",
+      "sha256": "f86fcc7f95c169fc507793a29a9cbf12b1fd9f87448e5ffb91394a1180a2fb23",
+      "bytes": 1280,
+      "expected": "normative-precision-36-signed-0.j2k.json",
+      "expectedSha256": "9e8ee0e853f8d91182b1a9333a838c7a61d43e5e321991be229337937bce2359",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-36",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-36-signed-1.j2k",
+      "sha256": "d81142fdb35f37f80644e19f6cd2e290cbfecb1c51b5c04f8d6755a9f3d13844",
+      "bytes": 1280,
+      "expected": "normative-precision-36-signed-1.j2k.json",
+      "expectedSha256": "046a6cd5f95ee3377458e2a26d59247a4c744df8911ee0f738c6cbf8403bd9c5",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-36",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-37-signed-0.j2k",
+      "sha256": "99d9cfde6710a8d8c687aa481299a6a991a6059237f6a0ff943388dc46a893cc",
+      "bytes": 1280,
+      "expected": "normative-precision-37-signed-0.j2k.json",
+      "expectedSha256": "99bd7dea533b90f0291ac044efa04d39185d8454442aa0056bdd26509954314e",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-37",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-37-signed-1.j2k",
+      "sha256": "15e2e9921f750c99b9f150b62eb476060fddca1d59c79267c92bb2d85d612c42",
+      "bytes": 1280,
+      "expected": "normative-precision-37-signed-1.j2k.json",
+      "expectedSha256": "005889b8c31876058a451b8475f2d2a640607caa39fd0bd5bc3c6f5abee55268",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-37",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-38-signed-0.j2k",
+      "sha256": "5d30bb6fd1a0585c0ba1d4aca9cc7402126fd36be6e5085cbd47981884a4f928",
+      "bytes": 1280,
+      "expected": "normative-precision-38-signed-0.j2k.json",
+      "expectedSha256": "6ef07b819900580372184ba56a997b0545f73e446df555f7f16a8dfc0eaeed4b",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-38",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "normative-precision-38-signed-1.j2k",
+      "sha256": "b06ffd356d73b2a7ded9d18a6fb747bd4545c9c1c18bd3fffe1ebe0833174770",
+      "bytes": 1280,
+      "expected": "normative-precision-38-signed-1.j2k.json",
+      "expectedSha256": "d49d244844bb2151584ad6c9043fdda94ccbbb7496fba2916692b67b1beafba8",
+      "oracle": "Normative T.800 E-1/E-2/E-8 (r=0.5) and G DC shift; independent Python integers",
+      "tolerance": 0,
+      "features": [
+        "precision-38",
+        "progressive-magnitude",
+        "no-DWT"
+      ]
+    },
+    {
+      "file": "packet-header-seed.j2k",
+      "sha256": "852cec5d5b5abed4c52e2a8d7a94762e80dde088f801559e5008c322fdf5e54d",
+      "bytes": 1282,
+      "expected": "packet-header-seed.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "OpenJPEG 2.5.4 decode",
+      "tolerance": 0,
+      "features": [
+        "EPH"
+      ]
+    },
+    {
+      "file": "packed-ppt.j2k",
+      "sha256": "3c09d9cc1fc5c2a669a4f4ed1137799c41486abcfaa6a06e6a3661d087a6c98d",
+      "bytes": 1287,
+      "expected": "packed-ppt.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Normative packet-header relocation of an independently encoded codestream",
+      "tolerance": 0,
+      "features": [
+        "PPT",
+        "EPH"
+      ]
+    },
+    {
+      "file": "packed-ppt-split.j2k",
+      "sha256": "aac6e830dea2d436c87cce7dbfb79bb6b28c7e25e0146557fb3bc83a4b6ac1f6",
+      "bytes": 1292,
+      "expected": "packed-ppt-split.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Normative split packed-header marker segments",
+      "tolerance": 0,
+      "features": [
+        "PPT",
+        "EPH",
+        "split-marker"
+      ]
+    },
+    {
+      "file": "packed-ppm.j2k",
+      "sha256": "c60cdd2dfb645a5f2e1f4a837133f12fe3da40249d744b7b34887aefb3ebec22",
+      "bytes": 1291,
+      "expected": "packed-ppm.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Normative packet-header relocation of an independently encoded codestream",
+      "tolerance": 0,
+      "features": [
+        "PPM",
+        "EPH"
+      ]
+    },
+    {
+      "file": "packed-ppm-split.j2k",
+      "sha256": "0c8209469c1c698e0f937d708ccb5a6601508013e1d19eb6dd3b1565b6ec0c03",
+      "bytes": 1296,
+      "expected": "packed-ppm-split.j2k.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Normative split packed-header marker segments",
+      "tolerance": 0,
+      "features": [
+        "PPM",
+        "EPH",
+        "split-marker"
+      ]
+    },
+    {
+      "file": "icc-gray.jp2",
+      "sha256": "a68aec928cfe1fa395a58aec08a2ab7e9bb8aaf359a4e90a549dd6f6a45fbd49",
+      "bytes": 1441,
+      "expected": "icc-gray.jp2.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Exact retained LittleCMS gray profile plus original decoded samples",
+      "tolerance": 0,
+      "features": [
+        "ICC",
+        "colr-method-2"
+      ]
+    },
+    {
+      "file": "cmyk.jpx",
+      "sha256": "ef63fffaa022c2b1a622288531e699972f6efdb4b5de7210e64181471fd14d40",
+      "bytes": 3865,
+      "expected": "cmyk.jpx.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Native CMYK planes and exact enumerated colour declaration",
+      "tolerance": 0,
+      "features": [
+        "CMYK",
+        "EnumCS-12"
+      ]
+    },
+    {
+      "file": "palette.jp2",
+      "sha256": "89173e0b8ce0d45d8d5eda3a27d29461a36da916429f2538f57d65169f308e54",
+      "bytes": 1899,
+      "expected": "palette.jp2.json",
+      "expectedSha256": "78735fbc863d2ba2c97820b208fde1e127cea7f3a1b0bded6ea10b0db15c3544",
+      "oracle": "Normative JP2 palette mapping, independently expanded in Python",
+      "tolerance": 0,
+      "features": [
+        "pclr",
+        "cmap"
+      ]
+    },
+    {
+      "file": "codestream-header-palette.jpx",
+      "sha256": "cbf6e17798e6f3fc3e07cd8a9a61a21d40ac18f584396c100c3143718501523a",
+      "bytes": 2274,
+      "expected": "codestream-header-palette.jpx.json",
+      "expectedSha256": "78735fbc863d2ba2c97820b208fde1e127cea7f3a1b0bded6ea10b0db15c3544",
+      "oracle": "Normative JPX codestream header replaces palette and component mapping defaults",
+      "tolerance": 0,
+      "features": [
+        "jpch",
+        "pclr",
+        "cmap",
+        "inheritance"
+      ]
+    },
+    {
+      "file": "alpha-1.jp2",
+      "sha256": "71b9211638225a39b60ba93e63055f89fe2cf1f824698d0ec5c742504d5800f7",
+      "bytes": 3818,
+      "expected": "alpha-1.jp2.json",
+      "expectedSha256": "48f4f4697c0a52419a48e829c0b18ae9fb043ede6abfda27ba72aced0d864f72",
+      "oracle": "Normative cdef alpha association",
+      "tolerance": 0,
+      "features": [
+        "cdef",
+        "alpha-1"
+      ]
+    },
+    {
+      "file": "alpha-2.jp2",
+      "sha256": "7b0cb6c9d6f8096f58d14ab2c5df2fa5d5ee5b9fc05f8b0a09aa74ebf68026b5",
+      "bytes": 3818,
+      "expected": "alpha-2.jp2.json",
+      "expectedSha256": "7cf5de9bf4d61a2a4401256b319a5177c15b0e0d50f76a671a65910f79f90aac",
+      "oracle": "Normative cdef alpha association",
+      "tolerance": 0,
+      "features": [
+        "cdef",
+        "alpha-2"
+      ]
+    },
+    {
+      "file": "layer-opacity-override.jpx",
+      "sha256": "47d2832beb8c2936d887883e41c4eb54ab41536348bab1bdfd8ee1019bc4b1a3",
+      "bytes": 3945,
+      "expected": "layer-opacity-override.jpx.json",
+      "expectedSha256": "48f4f4697c0a52419a48e829c0b18ae9fb043ede6abfda27ba72aced0d864f72",
+      "oracle": "Normative JPX layer opacity ignores default channel definitions",
+      "tolerance": 0,
+      "features": [
+        "jplh",
+        "opct",
+        "cdef",
+        "cgrp",
+        "inheritance"
+      ]
+    },
+    {
+      "file": "opacity-0.jpx",
+      "sha256": "3569c1c72470dd4f0aae833b98b6b2e0b958b13e69a58d77ddc006694a6dc079",
+      "bytes": 3882,
+      "expected": "opacity-0.jpx.json",
+      "expectedSha256": "48f4f4697c0a52419a48e829c0b18ae9fb043ede6abfda27ba72aced0d864f72",
+      "oracle": "Normative JPX opacity-channel declaration",
+      "tolerance": 0,
+      "features": [
+        "opct",
+        "opacity-0"
+      ]
+    },
+    {
+      "file": "opacity-1.jpx",
+      "sha256": "4f42bc4929fcd1b5478f13c587363b3c523b040ab4724a938cec651913b26a44",
+      "bytes": 3882,
+      "expected": "opacity-1.jpx.json",
+      "expectedSha256": "7cf5de9bf4d61a2a4401256b319a5177c15b0e0d50f76a671a65910f79f90aac",
+      "oracle": "Normative JPX opacity-channel declaration",
+      "tolerance": 0,
+      "features": [
+        "opct",
+        "opacity-1"
+      ]
+    },
+    {
+      "file": "chroma-key.jpx",
+      "sha256": "2e0db88e8c3eb869a34bcda8be2982f68f19cf94723eb4a7f091c2fb4f7037ac",
+      "bytes": 3887,
+      "expected": "chroma-key.jpx.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Native chroma-key metadata retained without changing colour samples",
+      "tolerance": 0,
+      "features": [
+        "opct",
+        "chroma-key"
+      ]
+    },
+    {
+      "file": "channel-order.jp2",
+      "sha256": "8f5ce24a2a8d358b3553dbb20ecb8705189971ee58c0b980016bc8b6affff151",
+      "bytes": 3818,
+      "expected": "channel-order.jp2.json",
+      "expectedSha256": "628d2a0b012e38abe2f549f563280143ddb0fe7ddf3ab94b37d635f97aa836fe",
+      "oracle": "Normative cdef colour associations and retained original channel numbers",
+      "tolerance": 0,
+      "features": [
+        "cdef",
+        "channel-reorder"
+      ]
+    },
+    {
+      "file": "color-alternatives.jpx",
+      "sha256": "ad1f5802169fe396792a784ebe8ee1ed68c8b1a8bc5d375f72532ecba5a56d63",
+      "bytes": 3914,
+      "expected": "color-alternatives.jpx.json",
+      "expectedSha256": "e94d99d2851266e05ea1c2e654f2b8f868eacf60c9caa80bbb12a0fb37a811fd",
+      "oracle": "Normative JPX colr priorities and exact EP",
+      "tolerance": 0,
+      "features": [
+        "colr-alternatives",
+        "CIELab",
+        "EP"
+      ]
+    },
+    {
+      "file": "internal-fragments.jpx",
+      "sha256": "1547044899262fbef8ab40a109ce1b7a9590c12327501ec250ec5f26e89fec55",
+      "bytes": 1224,
+      "expected": "internal-fragments.jpx.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Identity of internal concatenated codestream; original OpenJPEG decoded samples",
+      "tolerance": 0,
+      "features": [
+        "ftbl",
+        "flst",
+        "mdat"
+      ]
+    },
+    {
+      "file": "internal-cross-reference.jpx",
+      "sha256": "ee471141cd98535013856b0cc2bc36b7ca78250c0753a78dc890a881d815c3ff",
+      "bytes": 1222,
+      "expected": "internal-cross-reference.jpx.json",
+      "expectedSha256": "ab3fef9753b5f9368eacb93dc507c1a583da5dc05e44c91582772f7f6d0d341c",
+      "oracle": "Normative T.801 M.11.3.2 internal colour-box contents reference",
+      "tolerance": 0,
+      "features": [
+        "cref",
+        "flst",
+        "colr"
+      ]
+    }
+  ]
+}
