@@ -1,0 +1,9 @@
+MQ arithmetic decoding was reviewed and adapted from Mozilla PDF.js:
+Copyright 2012 Mozilla Foundation
+Licensed under the Apache License, Version 2.0 (the "License").
+See PDFJS-LICENSE and provenance.json.
+
+The PHP objects own bounded context buffers and per-request arithmetic state.
+The retained MQ reference vector checks port parity with the attributed source;
+it is not an independent algorithmic oracle. Encoded JPEG 2000 and JBIG2 streams
+are separately compared with independent encoders and decoders.

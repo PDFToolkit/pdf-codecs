@@ -1,0 +1,13 @@
+{
+  "source": "Mozilla PDF.js",
+  "revision": "ce87167432819f85df49b6b16c7a78556e9a4ee0",
+  "path": "src/core/arithmetic_decoder.js",
+  "url": "https://raw.githubusercontent.com/mozilla/pdf.js/ce87167432819f85df49b6b16c7a78556e9a4ee0/src/core/arithmetic_decoder.js",
+  "sha256": "d1b67c029de8324c8fc8851abfbb1dec1c3ac23f0b77f5e821c363d4a0245777",
+  "license": "Apache-2.0",
+  "adaptedObjects": [
+    "Arithmetic/MqDecoder.php",
+    "Arithmetic/ContextBuffer.php"
+  ],
+  "validationNote": "MQ fixture is attributed port parity, not an independent oracle."
+}
