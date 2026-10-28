@@ -1,0 +1,2603 @@
+{
+  "schema": 1,
+  "generator": "tools/generate_jbig2.py",
+  "mqEncoderRevision": "4553595aa094cad7d55c4efc9657ea31db23c742",
+  "cases": [
+    {
+      "name": "generic-t0-tp0",
+      "file": "generic-t0-tp0.jb2",
+      "sha256": "c7a6e83fb4aee81c9bbc0db296387db6c01378a268b4884914c1fc442db2a13d",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template0",
+        "no-prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d203366608e71c0f07e00ffffe00fc1e071ce20ccd98096d2c0aad540",
+      "samplesSha256": "2ca26f83267832f04d10427d6ebfc91ed24a6fd32c81005fbbd09730192b0d32"
+    },
+    {
+      "name": "generic-t0-tp1",
+      "file": "generic-t0-tp1.jb2",
+      "sha256": "f785828da5cadb0feb4cc221513157fdf3ac73fcae875e40c43e850ac0b32773",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template0",
+        "prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d20336660336660336660ffffe00fc1e071ce2071ce2096d2c0aad540",
+      "samplesSha256": "922c5997eb91a0b561b3af35e32ab778e60001d564f05359669fe1221bd08bd7"
+    },
+    {
+      "name": "generic-t1-tp0",
+      "file": "generic-t1-tp0.jb2",
+      "sha256": "ad2ab526a169a11eba1fbac81606cb14ef03a8a345e874d892601ac325ef92fd",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template1",
+        "no-prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d203366608e71c0f07e00ffffe00fc1e071ce20ccd98096d2c0aad540",
+      "samplesSha256": "2ca26f83267832f04d10427d6ebfc91ed24a6fd32c81005fbbd09730192b0d32"
+    },
+    {
+      "name": "generic-t1-tp1",
+      "file": "generic-t1-tp1.jb2",
+      "sha256": "73568091c857e03e2619689e5ae715b189303fcd2efd8392b5f48c6707521504",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template1",
+        "prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d20336660336660336660ffffe00fc1e071ce2071ce2096d2c0aad540",
+      "samplesSha256": "922c5997eb91a0b561b3af35e32ab778e60001d564f05359669fe1221bd08bd7"
+    },
+    {
+      "name": "generic-t2-tp0",
+      "file": "generic-t2-tp0.jb2",
+      "sha256": "e1701ac959176bf086ae2994c2a2df8b278215b50bcb4557e06ce1a7768da127",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template2",
+        "no-prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d203366608e71c0f07e00ffffe00fc1e071ce20ccd98096d2c0aad540",
+      "samplesSha256": "2ca26f83267832f04d10427d6ebfc91ed24a6fd32c81005fbbd09730192b0d32"
+    },
+    {
+      "name": "generic-t2-tp1",
+      "file": "generic-t2-tp1.jb2",
+      "sha256": "28c64ddc8729c3be36c755a48ace380ae852f8c7269eece2c48f5ace0fd1eadb",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template2",
+        "prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d20336660336660336660ffffe00fc1e071ce2071ce2096d2c0aad540",
+      "samplesSha256": "922c5997eb91a0b561b3af35e32ab778e60001d564f05359669fe1221bd08bd7"
+    },
+    {
+      "name": "generic-t3-tp0",
+      "file": "generic-t3-tp0.jb2",
+      "sha256": "6bc448907ae62fc584ebd5c68c182a0ecb661f7eac47dabc530e01b3f66c3ebf",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template3",
+        "no-prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d203366608e71c0f07e00ffffe00fc1e071ce20ccd98096d2c0aad540",
+      "samplesSha256": "2ca26f83267832f04d10427d6ebfc91ed24a6fd32c81005fbbd09730192b0d32"
+    },
+    {
+      "name": "generic-t3-tp1",
+      "file": "generic-t3-tp1.jb2",
+      "sha256": "e9976c74c9cc0af62799a3ee2647627527bca96f893162af5b3be6ba168cbb28",
+      "features": [
+        "generic",
+        "arithmetic",
+        "template3",
+        "prediction"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "556aa0696d20336660336660336660ffffe00fc1e071ce2071ce2096d2c0aad540",
+      "samplesSha256": "922c5997eb91a0b561b3af35e32ab778e60001d564f05359669fe1221bd08bd7"
+    },
+    {
+      "name": "generic-extended",
+      "file": "generic-extended.jb2",
+      "sha256": "729863267ef3da9428e2448e1d2b3914fd949705c481f411d503dec03e8b2bd9",
+      "features": [
+        "generic",
+        "extended-template"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 2018 7.4.6.2-3 and Figure3b; libjbig2dec/Poppler do not implement 12 AT",
+      "width": 19,
+      "height": 11,
+      "samples": "39ce60ce7380739ce09ce720e739c039ce60ce7380739ce09ce720e739c039ce60",
+      "samplesSha256": "d551e1cbdfef3d589a71e6d975c1dd7505c792da032fc567e69bb0ef49e08938"
+    },
+    {
+      "name": "refinement-t0-tp0",
+      "file": "refinement-t0-tp0.jb2",
+      "sha256": "437f78b0161cc321d75872a83dec7ff0cef61c5c6f3810ddfe7a73bc6b753542",
+      "features": [
+        "generic-refinement",
+        "template0",
+        "no-prediction"
+      ],
+      "requiredProof": "poppler",
+      "width": 19,
+      "height": 11,
+      "samples": "6db6c0db6da0b6db606db6c0db6da0b6db606db6c0db6da0b6db606db6c0db6da0",
+      "samplesSha256": "5e1c147e1b2ac804677aacf18363914ccac69a5aebb887df8687025bca57c10a"
+    },
+    {
+      "name": "refinement-page-tp0",
+      "file": "refinement-page-tp0.jb2",
+      "sha256": "0a6b3d11b7d4474d06530cbaaa65dd9db383579f7d3f3cafd6ca4ff78346dc32",
+      "features": [
+        "generic-refinement",
+        "page-buffer"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "6db6c0db6da0b6db606db6c0db6da0b6db606db6c0db6da0b6db606db6c0db6da0",
+      "samplesSha256": "5e1c147e1b2ac804677aacf18363914ccac69a5aebb887df8687025bca57c10a"
+    },
+    {
+      "name": "refinement-t0-tp1",
+      "file": "refinement-t0-tp1.jb2",
+      "sha256": "40e73e78511d3bd42ac7ff8ad9355c6f68e0d16d938cc7f00ac60ee5b312d6d0",
+      "features": [
+        "generic-refinement",
+        "template0",
+        "prediction"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "Intermediate-region transport plus 6.3.5.6 prediction; equivalent page-buffer variants compare with libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "ffffe0db6de0f6dbe0e002e0d001e0f003e0e002e0d001e0f6dbe0edb6e0ffffe0",
+      "samplesSha256": "accbb4835da384eb47d8410be846d8e9197d9436a96a5a2916cbc664f85b7ff2"
+    },
+    {
+      "name": "refinement-page-tp1",
+      "file": "refinement-page-tp1.jb2",
+      "sha256": "d776f3c2dc08980c76751188cbaf98bd1e5f27a881e09ca2016ff71412222966",
+      "features": [
+        "generic-refinement",
+        "page-buffer"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "ffffe0db6de0f6dbe0e002e0d001e0f003e0e002e0d001e0f6dbe0edb6e0ffffe0",
+      "samplesSha256": "accbb4835da384eb47d8410be846d8e9197d9436a96a5a2916cbc664f85b7ff2"
+    },
+    {
+      "name": "refinement-t1-tp0",
+      "file": "refinement-t1-tp0.jb2",
+      "sha256": "48d8159de422558679d9ac71c7ebfc2823dc54b61dfe40dbd399ba5a9ee698dc",
+      "features": [
+        "generic-refinement",
+        "template1",
+        "no-prediction"
+      ],
+      "requiredProof": "poppler",
+      "width": 19,
+      "height": 11,
+      "samples": "6db6c0db6da0b6db606db6c0db6da0b6db606db6c0db6da0b6db606db6c0db6da0",
+      "samplesSha256": "5e1c147e1b2ac804677aacf18363914ccac69a5aebb887df8687025bca57c10a"
+    },
+    {
+      "name": "refinement-t1-tp1",
+      "file": "refinement-t1-tp1.jb2",
+      "sha256": "54a5f75752107b8ad069f87b82620cde1c9eb9ed78dbbc79bcc75e8e5b702787",
+      "features": [
+        "generic-refinement",
+        "template1",
+        "prediction"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "Intermediate-region transport plus 6.3.5.6 prediction; equivalent page-buffer variants compare with libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "ffffe0db6de0f6dbe0e002e0d001e0f003e0e002e0d001e0f6dbe0edb6e0ffffe0",
+      "samplesSha256": "accbb4835da384eb47d8410be846d8e9197d9436a96a5a2916cbc664f85b7ff2"
+    },
+    {
+      "name": "generic-adaptive-moved",
+      "file": "generic-adaptive-moved.jb2",
+      "sha256": "6ab448153d389fbadd9e4b48c8d3102ac672e6c2c4c30ef9f0a81c678459ea68",
+      "features": [
+        "generic",
+        "adaptive-moved"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "5ad6a06b5ac0ad6b40b5ad60d6b5a05ad6a06b5ac0ad6b40b5ad60d6b5a05ad6a0",
+      "samplesSha256": "8e8ace47402ea5ce5316fbf69762e83fccaa649852b6e7c18152efb853a519e3"
+    },
+    {
+      "name": "generic-adaptive-overlapping",
+      "file": "generic-adaptive-overlapping.jb2",
+      "sha256": "fb73eb20f660a4b6cc7c592ca86067e2b32099c4e2b5973bb986bb7261f2b693",
+      "features": [
+        "generic",
+        "adaptive-overlapping"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 19,
+      "height": 11,
+      "samples": "5ad6a06b5ac0ad6b40b5ad60d6b5a05ad6a06b5ac0ad6b40b5ad60d6b5a05ad6a0",
+      "samplesSha256": "8e8ace47402ea5ce5316fbf69762e83fccaa649852b6e7c18152efb853a519e3"
+    },
+    {
+      "name": "custom-huffman-height",
+      "file": "custom-huffman-height.jb2",
+      "sha256": "611dcc185b99294cf46bedd031ab381e077666c8bd478aec0aa2f7777ffdb3f1",
+      "features": [
+        "symbols",
+        "custom-huffman",
+        "raw-collective"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 3,
+      "height": 3,
+      "samples": "408020",
+      "samplesSha256": "2b3f829cc23cbce98b4d47604f19e9a8051a4ceffb3e8effad8d8f937a5d931f"
+    },
+    {
+      "name": "text-c0-tr0-op0",
+      "file": "text-c0-tr0-op0.jb2",
+      "sha256": "6a9ce4ea9e4a0a314b40abc8aa8f617a79410b4588f87b986e19482879a2f8f1",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner0",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c0-tr0-op1",
+      "file": "text-c0-tr0-op1.jb2",
+      "sha256": "a92586b44682414e4ef615987b5cc44a188e08be2060fdc017564acfe1b2c11d",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner0",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c0-tr0-op2",
+      "file": "text-c0-tr0-op2.jb2",
+      "sha256": "c7067f1c60dbabf1f82ea8346b488e6f11e162ad4eae92786633c99428b807ae",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner0",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c0-tr0-op3",
+      "file": "text-c0-tr0-op3.jb2",
+      "sha256": "7971f0ba958c2d224a9ab07b087f90710a8719f50a2c3f7bce5e60424c24aed5",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner0",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c1-tr0-op0",
+      "file": "text-c1-tr0-op0.jb2",
+      "sha256": "632b60cb9c83058608b1e316853dde0da18b6cb43341e1a7f553997a494ac588",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner1",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c1-tr0-op1",
+      "file": "text-c1-tr0-op1.jb2",
+      "sha256": "2f3c75cd254c77608dee2f7c78190a196aed221d52c897838d80470daea638d5",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner1",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c1-tr0-op2",
+      "file": "text-c1-tr0-op2.jb2",
+      "sha256": "aa5609a09f5d96c227da4e4761e657005a79df175a51d7a7eb3515c15546adff",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner1",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c1-tr0-op3",
+      "file": "text-c1-tr0-op3.jb2",
+      "sha256": "4b44e1acb0c17f367d5ed832cfd389a7be513ea763922f439c3a015b63771652",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner1",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c2-tr0-op0",
+      "file": "text-c2-tr0-op0.jb2",
+      "sha256": "ca203f415599102d4648fefa48d5e70e54bcef5c8a5b3085b01c74543ee9f61b",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner2",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c2-tr0-op1",
+      "file": "text-c2-tr0-op1.jb2",
+      "sha256": "0d1c8ebea6f90d0fc407f29f0904607506149c9c067ef5424b39cc84f66a2bec",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner2",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c2-tr0-op2",
+      "file": "text-c2-tr0-op2.jb2",
+      "sha256": "646a82398328e8f0a6990492224ed5ee2f51fab6fcc031c0c72d0e1f0664f945",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner2",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c2-tr0-op3",
+      "file": "text-c2-tr0-op3.jb2",
+      "sha256": "62b59ba7b613c69fbdc0aeff44ba23a91a6a78df764e23dd2b5662fa26df87c3",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner2",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c3-tr0-op0",
+      "file": "text-c3-tr0-op0.jb2",
+      "sha256": "c5ad0580bfa27e8f3dfc16c563b657390466774019b1c927c48ff8de404b5a42",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner3",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c3-tr0-op1",
+      "file": "text-c3-tr0-op1.jb2",
+      "sha256": "08b34a65b80d40d06c44d94ece323c479472841eb978de9eb229ceef7a082b28",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner3",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c3-tr0-op2",
+      "file": "text-c3-tr0-op2.jb2",
+      "sha256": "7cb4438d67cd5e02105a2c30e2a31dcd056a912f1cbce5d1c355e4c1215072de",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner3",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c3-tr0-op3",
+      "file": "text-c3-tr0-op3.jb2",
+      "sha256": "0b4ba102b13e7128dd7a7d0a44187d7dc49562985ebefae74f2d7d912a558be6",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "normal-direction",
+        "corner3",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c0-tr1-op0",
+      "file": "text-c0-tr1-op0.jb2",
+      "sha256": "321ad326f6b260fea080e16cae5695a47f5d33d719d14ff1a22961068e8a0099",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner0",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c0-tr1-op1",
+      "file": "text-c0-tr1-op1.jb2",
+      "sha256": "a1cc0f40c97f46e0957d8f2e0164dd7a0cee6ec7560d4b134ffed87e3855553e",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner0",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c0-tr1-op2",
+      "file": "text-c0-tr1-op2.jb2",
+      "sha256": "e260a738e31dfe5f0a8761fd278f0b070267ccf2063b939dd0982a14a414960c",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner0",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c0-tr1-op3",
+      "file": "text-c0-tr1-op3.jb2",
+      "sha256": "9225ab7ef5a12b811e9d3a93ba0a0b004c540c3bdb3093fb6d06ba8a2bb1c7b8",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner0",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c1-tr1-op0",
+      "file": "text-c1-tr1-op0.jb2",
+      "sha256": "cd295dc2d59eedd4f1254bee8ea1a6c0f62b4ca8f53bfce6b91a61cd083c42a6",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner1",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c1-tr1-op1",
+      "file": "text-c1-tr1-op1.jb2",
+      "sha256": "502c1cefcc53631a8f6b70f1f51cc338e02359cdefeebc40a42c92182ee0cf4c",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner1",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c1-tr1-op2",
+      "file": "text-c1-tr1-op2.jb2",
+      "sha256": "50c06211ddaaac20c02e1384739a90c01322194e9322b4d42d602771044c5b1a",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner1",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c1-tr1-op3",
+      "file": "text-c1-tr1-op3.jb2",
+      "sha256": "ca223147bb8363a95f9155107e5b16a212f7ff30ac73da968681491ccd3d9968",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner1",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c2-tr1-op0",
+      "file": "text-c2-tr1-op0.jb2",
+      "sha256": "68ec85b4a9c13550d513ed7983b4c5f6858aa5f6ceb4dfe3c37f6cfc75095bb1",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner2",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c2-tr1-op1",
+      "file": "text-c2-tr1-op1.jb2",
+      "sha256": "06a52e2a7190c8099a31dcdc3b2b4a8c856ceb9a7796d43cdf89100debb8606f",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner2",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c2-tr1-op2",
+      "file": "text-c2-tr1-op2.jb2",
+      "sha256": "2bb0ff919b4ff2808eab795334dbccb29e5d27e0e5ffde731d4d4a947b3ce91f",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner2",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c2-tr1-op3",
+      "file": "text-c2-tr1-op3.jb2",
+      "sha256": "6bf89afbf4f4499652640ec65f1a78dca7e30a59d6aeb96fa8d2333afa52db9d",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner2",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c3-tr1-op0",
+      "file": "text-c3-tr1-op0.jb2",
+      "sha256": "662b33f89b7fe55aea697701bbae478c711b7f83c46976bbe8a2015cba8d3ca1",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner3",
+        "operator0",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000000000000000000000000000000",
+      "samplesSha256": "6a4875ddaceaa91fb3369f0f6d962f77442daf1b1d97733457d12bcabdf79441"
+    },
+    {
+      "name": "text-c3-tr1-op1",
+      "file": "text-c3-tr1-op1.jb2",
+      "sha256": "6482a2175c10ffdf5de59f83d1c795ecf58c81bef123d8ed9b1c52a281bcf60b",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner3",
+        "operator1",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "text-c3-tr1-op2",
+      "file": "text-c3-tr1-op2.jb2",
+      "sha256": "833588f81c4d93b695487c00cdd520d91cc6fc82c150803c8e45bd481b2c0b21",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner3",
+        "operator2",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000a0006000c000000000000000000",
+      "samplesSha256": "a8256c4ba9e648c2fff7033e73e9f5d9f9d46c0155dbaf23319df0f8a4bd393e"
+    },
+    {
+      "name": "text-c3-tr1-op3",
+      "file": "text-c3-tr1-op3.jb2",
+      "sha256": "cb2d0fb2b311fd05011ca4d0aa4627b134e4febd90fde1b98586f0c7d72ae85e",
+      "features": [
+        "text",
+        "arithmetic",
+        "huffman-dictionary",
+        "transposition",
+        "corner3",
+        "operator3",
+        "strips"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 11,
+      "height": 11,
+      "samples": "00000000000000000400080002000000000000000000",
+      "samplesSha256": "1a33c74e5b573b01a589ba498e12b6605adb7d47115b457e203b0d9a5ce052b6"
+    },
+    {
+      "name": "huffman-symbol-refinement-t0",
+      "file": "huffman-symbol-refinement-t0.jb2",
+      "sha256": "229226e6af087424fe48191d01702d244d5aa40d8a7f5f1c9cd944c44789bfc7",
+      "features": [
+        "symbols",
+        "huffman",
+        "refinement",
+        "template0"
+      ],
+      "requiredProof": "poppler",
+      "width": 3,
+      "height": 3,
+      "samples": "20c040",
+      "samplesSha256": "458f467660f44d74f466f7fc0638eb83e880ff6d1d96f6c8aab1e395d9fd3333"
+    },
+    {
+      "name": "huffman-text-refinement-t0",
+      "file": "huffman-text-refinement-t0.jb2",
+      "sha256": "4b14cd47097a4d8fed826598b82f19fffc542401985e750d30957df050e1f4b4",
+      "features": [
+        "text",
+        "huffman",
+        "refinement",
+        "template0"
+      ],
+      "requiredProof": "poppler",
+      "width": 3,
+      "height": 3,
+      "samples": "20c040",
+      "samplesSha256": "458f467660f44d74f466f7fc0638eb83e880ff6d1d96f6c8aab1e395d9fd3333"
+    },
+    {
+      "name": "huffman-symbol-refinement-t1",
+      "file": "huffman-symbol-refinement-t1.jb2",
+      "sha256": "16ed8c234177329ee5e715d5f1ec6a386293dce5c8fb35c485a4b35de9bb7e65",
+      "features": [
+        "symbols",
+        "huffman",
+        "refinement",
+        "template1"
+      ],
+      "requiredProof": "poppler",
+      "width": 3,
+      "height": 3,
+      "samples": "20c040",
+      "samplesSha256": "458f467660f44d74f466f7fc0638eb83e880ff6d1d96f6c8aab1e395d9fd3333"
+    },
+    {
+      "name": "huffman-text-refinement-t1",
+      "file": "huffman-text-refinement-t1.jb2",
+      "sha256": "381211333aeb2cf3ec0bb07a2e92fcd01d1d253793c0c326f43e45f6930c1c3a",
+      "features": [
+        "text",
+        "huffman",
+        "refinement",
+        "template1"
+      ],
+      "requiredProof": "poppler",
+      "width": 3,
+      "height": 3,
+      "samples": "20c040",
+      "samplesSha256": "458f467660f44d74f466f7fc0638eb83e880ff6d1d96f6c8aab1e395d9fd3333"
+    },
+    {
+      "name": "huffman-symbol-aggregate",
+      "file": "huffman-symbol-aggregate.jb2",
+      "sha256": "7a5ea4782ed69f5655fed0e9543c7847330f96f5de6af0baa72f5aa590c689d1",
+      "features": [
+        "symbols",
+        "huffman",
+        "aggregate"
+      ],
+      "requiredProof": "poppler",
+      "width": 7,
+      "height": 3,
+      "samples": "549832",
+      "samplesSha256": "1b15a9460700569eef15a820442c80044f9599af21d38bdcd60d05568b9546ef"
+    },
+    {
+      "name": "arithmetic-symbol-aggregate",
+      "file": "arithmetic-symbol-aggregate.jb2",
+      "sha256": "450782edb5ed2c350704d90a94da7c47da751885f625727d5b1245aca4063219",
+      "features": [
+        "symbols",
+        "arithmetic",
+        "aggregate"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 3,
+      "samples": "549832",
+      "samplesSha256": "1b15a9460700569eef15a820442c80044f9599af21d38bdcd60d05568b9546ef"
+    },
+    {
+      "name": "huffman-shared-refinement-contexts",
+      "file": "huffman-shared-refinement-contexts.jb2",
+      "sha256": "54881a3530fd32d63c629141ebae87c077c8bfa674c8522e19db5fd1e10455c9",
+      "features": [
+        "text",
+        "huffman",
+        "refinement",
+        "shared-contexts"
+      ],
+      "requiredProof": "poppler",
+      "width": 7,
+      "height": 3,
+      "samples": "38d45a",
+      "samplesSha256": "aeb08f7d7c137f245787c154a5d12e06738c1f8d1b2cf87a8b05f7d91c46dc12"
+    },
+    {
+      "name": "retained-bitmap-contexts",
+      "file": "retained-bitmap-contexts.jb2",
+      "sha256": "7e386a5eefa046a86d28d05564b206231c8954bbe38c0d3f249651bc66fd62ac",
+      "features": [
+        "symbols",
+        "arithmetic",
+        "retained-contexts"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 7.4.2.2/E.3.7-8 context copies; libjbig2dec NYI and Poppler resets retained states",
+      "width": 7,
+      "height": 5,
+      "samples": "5a6aacb4d6",
+      "samplesSha256": "9a908655f10f3f9c4f128d618c0c57511d26912d6c7488bc6c8e11de1a71040a"
+    },
+    {
+      "name": "retained-independent-branches",
+      "file": "retained-independent-branches.jb2",
+      "sha256": "6cd2f60632daca54e51b8e4dffadfb7504cd1bfed388cee75e28ef607935aab0",
+      "features": [
+        "symbols",
+        "retained-contexts",
+        "independent-branches"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 7.4.2.2/E.3.7-8 context copies; libjbig2dec NYI and Poppler resets retained states",
+      "width": 14,
+      "height": 5,
+      "samples": "5a306b8cac60b518d6c4",
+      "samplesSha256": "48f25c7c703a427a41a9e74ead49a4c09f4c38871974a987191a26cc954469a5"
+    },
+    {
+      "name": "halftone-t0-skip0-op0-default0",
+      "file": "halftone-t0-skip0-op0-default0.jb2",
+      "sha256": "599a382679e2fc354a443a097a7e0b25f1b805ece85690d1ea7c64246e2514be",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t0-skip0-op1-default0",
+      "file": "halftone-t0-skip0-op1-default0.jb2",
+      "sha256": "5b8182410f9944713813f596d8927c98f25fdbdfe3157244205049483306c753",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t0-skip0-op2-default0",
+      "file": "halftone-t0-skip0-op2-default0.jb2",
+      "sha256": "d97d1c890c9293fc30ff7a535013515a9ee41f76fefe16a61f961895c5aafc4c",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4a8002a46c",
+      "samplesSha256": "46660716de40cf6949d9ccf63e1c375bf09d3463977ef1851e6dfaa90f4f3609"
+    },
+    {
+      "name": "halftone-t0-skip0-op3-default0",
+      "file": "halftone-t0-skip0-op3-default0.jb2",
+      "sha256": "8eb6f4b1a1cb979367408739ef4519bfa85bc12ac60e53afd2dfd3febc91a47c",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4afc7ea410",
+      "samplesSha256": "c5da9921ee97b73a1af6eabc09c9dc0202d19431cf74080cb73bcde6636dd12b"
+    },
+    {
+      "name": "halftone-t0-skip0-op4-default0",
+      "file": "halftone-t0-skip0-op4-default0.jb2",
+      "sha256": "9fba663550beeacd727affb35e5d4bbb3e2c6cd99c96e8b47a7101c95d9c0b17",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t0-skip0-op0-default1",
+      "file": "halftone-t0-skip0-op0-default1.jb2",
+      "sha256": "f26a92b1ce7d1481379b910a313b3cdc2e7006733e40e8b5517955cfe5975f3a",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t0-skip0-op1-default1",
+      "file": "halftone-t0-skip0-op1-default1.jb2",
+      "sha256": "e788c97fe52ce88b7ddc77413fbe46c17a0b414a0abd007aaeebed8bbdd225b5",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "fcfefe7efe",
+      "samplesSha256": "2b0cdb6d23d262a9bbe428689f8b4c99aeeb7a1694fef2d448b2021a811ff7c7"
+    },
+    {
+      "name": "halftone-t0-skip0-op2-default1",
+      "file": "halftone-t0-skip0-op2-default1.jb2",
+      "sha256": "b60fc17e777bffb842750e4e3536a455b51562c44a2d6424d5f17fa45ee94e9d",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b47efc5a92",
+      "samplesSha256": "15f0f1c895d204f1865d1ba1617e6d010133e6c57d14480b190c30395a1fb7da"
+    },
+    {
+      "name": "halftone-t0-skip0-op3-default1",
+      "file": "halftone-t0-skip0-op3-default1.jb2",
+      "sha256": "42f4f7459badde3ccffec0e019071ae54190e1288ece170289a60a3058640169",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b402805aee",
+      "samplesSha256": "5dafcbdcbac77bbd6bcb7177a98caa028853a5ee4ecaf1c8e9bf4b777cf61562"
+    },
+    {
+      "name": "halftone-t0-skip0-op4-default1",
+      "file": "halftone-t0-skip0-op4-default1.jb2",
+      "sha256": "10e655106d1179d7e4ebfc8711deb3cdb293d115b6e8b015a5c3560fd9bc2b08",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "no-skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t0-skip1-op0-default0",
+      "file": "halftone-t0-skip1-op0-default0.jb2",
+      "sha256": "06698fe717f18ead6c7b7b2d61a14a30fdd6958b24952c28ab28347aaa5acabc",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0202020202",
+      "samplesSha256": "7dfd2b6c5b422920757984cf2cbce642dca9a05207c57af24ad995b2d90fb4e9"
+    },
+    {
+      "name": "halftone-t0-skip1-op1-default0",
+      "file": "halftone-t0-skip1-op1-default0.jb2",
+      "sha256": "708137508a758889b27a332dcb73f429dbc421d5423b2b3c2b60ce931dcb9abe",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t0-skip1-op2-default0",
+      "file": "halftone-t0-skip1-op2-default0.jb2",
+      "sha256": "e2765044c7b6ded2aff7a09e06f965a943a52194af049ae3a35e54a15aac7569",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2a060e92b2",
+      "samplesSha256": "57d94d92e9f3244ba76816c3a2d9372113c61ebb08e8a6fb183f0b9d952a5ab1"
+    },
+    {
+      "name": "halftone-t0-skip1-op3-default0",
+      "file": "halftone-t0-skip1-op3-default0.jb2",
+      "sha256": "3978c4c37883cd88c11e87a8945c00c63a5ebedce2c601f8caaaa0a919c93c11",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2af2fa9246",
+      "samplesSha256": "b0181599482f870a23d36eb77f9012a65c38b3c490257a8b7108ca8b59274d9f"
+    },
+    {
+      "name": "halftone-t0-skip1-op4-default0",
+      "file": "halftone-t0-skip1-op4-default0.jb2",
+      "sha256": "8c9e0c0bf8c4d2ca70e06192c0a58fd2df430a137c610463c462285390e65630",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "d6b6620262",
+      "samplesSha256": "d55fa7ab9d6e6f2a96f19bcfa6efe6a8a9ea9068582e7d82ec0e0efdd2f4c2e0"
+    },
+    {
+      "name": "halftone-t0-skip1-op0-default1",
+      "file": "halftone-t0-skip1-op0-default1.jb2",
+      "sha256": "67e8ac0a174d1d36fa6e07a16899b133d00bc36e25e4d549ea3638e5a34eb544",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t0-skip1-op1-default1",
+      "file": "halftone-t0-skip1-op1-default1.jb2",
+      "sha256": "ad09f5f113faa36fc7017a8b76c107000e0e3d2fa6f4b3ca4b88513c8784b202",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "f4fcfcfcf8",
+      "samplesSha256": "361a512af6441c92e4650301b5d9ed671483b2684fe3887cbbb4877202c4f712"
+    },
+    {
+      "name": "halftone-t0-skip1-op2-default1",
+      "file": "halftone-t0-skip1-op2-default1.jb2",
+      "sha256": "cc59028beb8246a5fe5ba1423cb6f1b6296aabadfe7954b9982b79864bcf21e6",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4f8f06c4c",
+      "samplesSha256": "5de8b4a95923263fc9029a82581182abca99202ea3548f68a4c259d82be0ddc1"
+    },
+    {
+      "name": "halftone-t0-skip1-op3-default1",
+      "file": "halftone-t0-skip1-op3-default1.jb2",
+      "sha256": "6e60bb39ee24f637e103a7540d342469b6b47c9fed4a8f7a067ec6c6b3b6ecdf",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d40c046cb8",
+      "samplesSha256": "9707513b1ac66c699145814cb8b7ec603979796ec4d1fb7ce0052caf34f5632c"
+    },
+    {
+      "name": "halftone-t0-skip1-op4-default1",
+      "file": "halftone-t0-skip1-op4-default1.jb2",
+      "sha256": "20eed6e4d57ed837c4c9b8e074207bb33b860d68715097ee3a3eae493ab72bca",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template0",
+        "skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4b4600060",
+      "samplesSha256": "44e28d87812603b505f7a728a8b04738eb0f8273ca4d56c26f0651e5dab6e097"
+    },
+    {
+      "name": "halftone-t1-skip0-op0-default0",
+      "file": "halftone-t1-skip0-op0-default0.jb2",
+      "sha256": "d0bd2d8e0dd70c4b5e22eefcb23bba842823d43beda5b836aead33d0c83f1b16",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t1-skip0-op1-default0",
+      "file": "halftone-t1-skip0-op1-default0.jb2",
+      "sha256": "8113982ecf8e6771ee859490d65d43eeeed7cc75d75cbccfc2c1601ce429fc6b",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t1-skip0-op2-default0",
+      "file": "halftone-t1-skip0-op2-default0.jb2",
+      "sha256": "b8a98be2e8cad5ec3d32ad6776db059bb2896270f14b60defc10eba1bd16dfbc",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4a8002a46c",
+      "samplesSha256": "46660716de40cf6949d9ccf63e1c375bf09d3463977ef1851e6dfaa90f4f3609"
+    },
+    {
+      "name": "halftone-t1-skip0-op3-default0",
+      "file": "halftone-t1-skip0-op3-default0.jb2",
+      "sha256": "9d9d836f028b16e5c5153545db9a1809645a518d0f756def463d0d56e828f7c9",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4afc7ea410",
+      "samplesSha256": "c5da9921ee97b73a1af6eabc09c9dc0202d19431cf74080cb73bcde6636dd12b"
+    },
+    {
+      "name": "halftone-t1-skip0-op4-default0",
+      "file": "halftone-t1-skip0-op4-default0.jb2",
+      "sha256": "db3e05f1a6b0a30960244cbb302ad482cdf0a5fce8b095e6cbe9750c8559c9d7",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t1-skip0-op0-default1",
+      "file": "halftone-t1-skip0-op0-default1.jb2",
+      "sha256": "0d5fae655425f0c8bf64070a4c94cd55b9672ae023d59ba34695fa2618498348",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t1-skip0-op1-default1",
+      "file": "halftone-t1-skip0-op1-default1.jb2",
+      "sha256": "079edfb3b1721d6e3cf24a4c9f85442b5530860e53df347d88c6f3127558a2d1",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "fcfefe7efe",
+      "samplesSha256": "2b0cdb6d23d262a9bbe428689f8b4c99aeeb7a1694fef2d448b2021a811ff7c7"
+    },
+    {
+      "name": "halftone-t1-skip0-op2-default1",
+      "file": "halftone-t1-skip0-op2-default1.jb2",
+      "sha256": "fa6e51e35b3b38a243ff38da512e2c00e621cc40c9cab488fc7bf19fb4e27165",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b47efc5a92",
+      "samplesSha256": "15f0f1c895d204f1865d1ba1617e6d010133e6c57d14480b190c30395a1fb7da"
+    },
+    {
+      "name": "halftone-t1-skip0-op3-default1",
+      "file": "halftone-t1-skip0-op3-default1.jb2",
+      "sha256": "2aace48edc834691ca1084ddd931bf481716da2d19520abd26626e3fd55bf717",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b402805aee",
+      "samplesSha256": "5dafcbdcbac77bbd6bcb7177a98caa028853a5ee4ecaf1c8e9bf4b777cf61562"
+    },
+    {
+      "name": "halftone-t1-skip0-op4-default1",
+      "file": "halftone-t1-skip0-op4-default1.jb2",
+      "sha256": "d0aaa997db65789184de115f4c206672784a937ed68071a7d4e733211e9aa58c",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "no-skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t1-skip1-op0-default0",
+      "file": "halftone-t1-skip1-op0-default0.jb2",
+      "sha256": "85c9663d95e1b42e82368e6443798b56e352f22d6a7e8f594d6b3c896a2253de",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0202020202",
+      "samplesSha256": "7dfd2b6c5b422920757984cf2cbce642dca9a05207c57af24ad995b2d90fb4e9"
+    },
+    {
+      "name": "halftone-t1-skip1-op1-default0",
+      "file": "halftone-t1-skip1-op1-default0.jb2",
+      "sha256": "183ccb8216fd174f1bfca69432d7cf73de7fece5dcf55fb290000f7fb2b26771",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t1-skip1-op2-default0",
+      "file": "halftone-t1-skip1-op2-default0.jb2",
+      "sha256": "f38351afd8e3f5d24e05e59efb71368268b96ab36754a4b06c2ebf2b9b43fc23",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2a060e92b2",
+      "samplesSha256": "57d94d92e9f3244ba76816c3a2d9372113c61ebb08e8a6fb183f0b9d952a5ab1"
+    },
+    {
+      "name": "halftone-t1-skip1-op3-default0",
+      "file": "halftone-t1-skip1-op3-default0.jb2",
+      "sha256": "99c8083d193ba5c983ba214e3a12bab0e4c80057fcc4b31e5eae364086c76a5b",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2af2fa9246",
+      "samplesSha256": "b0181599482f870a23d36eb77f9012a65c38b3c490257a8b7108ca8b59274d9f"
+    },
+    {
+      "name": "halftone-t1-skip1-op4-default0",
+      "file": "halftone-t1-skip1-op4-default0.jb2",
+      "sha256": "1f110842aa259b84394828e0ebb3480cf320e3649ee4a11453515e2885f48d2b",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "d6b6620262",
+      "samplesSha256": "d55fa7ab9d6e6f2a96f19bcfa6efe6a8a9ea9068582e7d82ec0e0efdd2f4c2e0"
+    },
+    {
+      "name": "halftone-t1-skip1-op0-default1",
+      "file": "halftone-t1-skip1-op0-default1.jb2",
+      "sha256": "bc3623e289e0d5133a5614f60336fcb0d7f7267ab3514f6aa0f7474a2cbf20fd",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t1-skip1-op1-default1",
+      "file": "halftone-t1-skip1-op1-default1.jb2",
+      "sha256": "5c407a1e62dfe22f49f4bcc21fe6449ec7f649d9132cccf31c6eae036c892285",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "f4fcfcfcf8",
+      "samplesSha256": "361a512af6441c92e4650301b5d9ed671483b2684fe3887cbbb4877202c4f712"
+    },
+    {
+      "name": "halftone-t1-skip1-op2-default1",
+      "file": "halftone-t1-skip1-op2-default1.jb2",
+      "sha256": "06d70459e85bdf34d79011c26cd08c3faf2cfaa93d7e2a62f3b8782072b805bf",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4f8f06c4c",
+      "samplesSha256": "5de8b4a95923263fc9029a82581182abca99202ea3548f68a4c259d82be0ddc1"
+    },
+    {
+      "name": "halftone-t1-skip1-op3-default1",
+      "file": "halftone-t1-skip1-op3-default1.jb2",
+      "sha256": "985b9c580512275251cd6f7de3c6ac9d5ebbcc00bc4ae0dad8e64f60ac163059",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d40c046cb8",
+      "samplesSha256": "9707513b1ac66c699145814cb8b7ec603979796ec4d1fb7ce0052caf34f5632c"
+    },
+    {
+      "name": "halftone-t1-skip1-op4-default1",
+      "file": "halftone-t1-skip1-op4-default1.jb2",
+      "sha256": "f7b759a5933a38a69f34686f3c2338e54f7816b8d7059f9b07f9e3792356aee8",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template1",
+        "skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4b4600060",
+      "samplesSha256": "44e28d87812603b505f7a728a8b04738eb0f8273ca4d56c26f0651e5dab6e097"
+    },
+    {
+      "name": "halftone-t2-skip0-op0-default0",
+      "file": "halftone-t2-skip0-op0-default0.jb2",
+      "sha256": "4cb61f5326ed6422f9ae8c3cad03c70e292cb0f042cdfde28e019c5b96155f6b",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t2-skip0-op1-default0",
+      "file": "halftone-t2-skip0-op1-default0.jb2",
+      "sha256": "f46c11eed1b8fdbaac6723c9ddaa6ee8b8f85ff3046f107b869c059bc0e327ae",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t2-skip0-op2-default0",
+      "file": "halftone-t2-skip0-op2-default0.jb2",
+      "sha256": "b7e5baf1ffb3a740cc54112595ec002e2b3424725641ce54a2e8878b6ca68363",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4a8002a46c",
+      "samplesSha256": "46660716de40cf6949d9ccf63e1c375bf09d3463977ef1851e6dfaa90f4f3609"
+    },
+    {
+      "name": "halftone-t2-skip0-op3-default0",
+      "file": "halftone-t2-skip0-op3-default0.jb2",
+      "sha256": "0c249ad650ac1ccdc59755125e6d08749f7d06957b44543b2d89a0796e0c6a82",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4afc7ea410",
+      "samplesSha256": "c5da9921ee97b73a1af6eabc09c9dc0202d19431cf74080cb73bcde6636dd12b"
+    },
+    {
+      "name": "halftone-t2-skip0-op4-default0",
+      "file": "halftone-t2-skip0-op4-default0.jb2",
+      "sha256": "7aae8d2665b8cb2e3215c4fa0b908a8809107a3608ec34e81c13d812c073ebd2",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t2-skip0-op0-default1",
+      "file": "halftone-t2-skip0-op0-default1.jb2",
+      "sha256": "9b29a20b1e6999f0384ba95ebe2d26dc3b05143d1bca737596ac2e04921ef422",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t2-skip0-op1-default1",
+      "file": "halftone-t2-skip0-op1-default1.jb2",
+      "sha256": "ebeb12c19347a0a5d267bf55baab92c5e7f61869a67ff5b4afe14a641bbffd0a",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "fcfefe7efe",
+      "samplesSha256": "2b0cdb6d23d262a9bbe428689f8b4c99aeeb7a1694fef2d448b2021a811ff7c7"
+    },
+    {
+      "name": "halftone-t2-skip0-op2-default1",
+      "file": "halftone-t2-skip0-op2-default1.jb2",
+      "sha256": "dce92391944732376cbd36da59379a36338ed075e98b2420a202084a1edbfa9f",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b47efc5a92",
+      "samplesSha256": "15f0f1c895d204f1865d1ba1617e6d010133e6c57d14480b190c30395a1fb7da"
+    },
+    {
+      "name": "halftone-t2-skip0-op3-default1",
+      "file": "halftone-t2-skip0-op3-default1.jb2",
+      "sha256": "79377c4cc3178af8daad11f70652de2fa96b70653a8c43ca7f425203f8b11793",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b402805aee",
+      "samplesSha256": "5dafcbdcbac77bbd6bcb7177a98caa028853a5ee4ecaf1c8e9bf4b777cf61562"
+    },
+    {
+      "name": "halftone-t2-skip0-op4-default1",
+      "file": "halftone-t2-skip0-op4-default1.jb2",
+      "sha256": "e9fd816d827fa435f4e6e8283c4345f808837f9b9960e4b42f458492b7cd3c34",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "no-skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t2-skip1-op0-default0",
+      "file": "halftone-t2-skip1-op0-default0.jb2",
+      "sha256": "56dca60fa8df56a132a75108b2e7ba88687ae2579a947d0fd2210ed10b2b44e0",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0202020202",
+      "samplesSha256": "7dfd2b6c5b422920757984cf2cbce642dca9a05207c57af24ad995b2d90fb4e9"
+    },
+    {
+      "name": "halftone-t2-skip1-op1-default0",
+      "file": "halftone-t2-skip1-op1-default0.jb2",
+      "sha256": "7dc265e2010403dc92a947038a33d7964f32cd4fc80f09b1beeb61369d23feb0",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t2-skip1-op2-default0",
+      "file": "halftone-t2-skip1-op2-default0.jb2",
+      "sha256": "a4e57d935405038dc78802c2add966282d313ab47e301e011969d263ac0d3d80",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2a060e92b2",
+      "samplesSha256": "57d94d92e9f3244ba76816c3a2d9372113c61ebb08e8a6fb183f0b9d952a5ab1"
+    },
+    {
+      "name": "halftone-t2-skip1-op3-default0",
+      "file": "halftone-t2-skip1-op3-default0.jb2",
+      "sha256": "2888b10d46b403c4eb538a6cd2b091781d2f8addc24e7c0eadd54ff54cbe9108",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2af2fa9246",
+      "samplesSha256": "b0181599482f870a23d36eb77f9012a65c38b3c490257a8b7108ca8b59274d9f"
+    },
+    {
+      "name": "halftone-t2-skip1-op4-default0",
+      "file": "halftone-t2-skip1-op4-default0.jb2",
+      "sha256": "6530db1536a5c218223e43ec079ede62dce1823dc5d431e1fe402fa4fe2d108c",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "d6b6620262",
+      "samplesSha256": "d55fa7ab9d6e6f2a96f19bcfa6efe6a8a9ea9068582e7d82ec0e0efdd2f4c2e0"
+    },
+    {
+      "name": "halftone-t2-skip1-op0-default1",
+      "file": "halftone-t2-skip1-op0-default1.jb2",
+      "sha256": "66ca54ca2a1357d39a9c6978f6c09b5b6c92d92b8b97eb21868592641c27cd56",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t2-skip1-op1-default1",
+      "file": "halftone-t2-skip1-op1-default1.jb2",
+      "sha256": "7b9bb31559eecf4a68ca9e54ea979597361075d2df1c7a7ee35d444017775e79",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "f4fcfcfcf8",
+      "samplesSha256": "361a512af6441c92e4650301b5d9ed671483b2684fe3887cbbb4877202c4f712"
+    },
+    {
+      "name": "halftone-t2-skip1-op2-default1",
+      "file": "halftone-t2-skip1-op2-default1.jb2",
+      "sha256": "071f25c5df1421a55ab060b445fe5bbac088ce34ffd64fc3bc048f9181063dd7",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4f8f06c4c",
+      "samplesSha256": "5de8b4a95923263fc9029a82581182abca99202ea3548f68a4c259d82be0ddc1"
+    },
+    {
+      "name": "halftone-t2-skip1-op3-default1",
+      "file": "halftone-t2-skip1-op3-default1.jb2",
+      "sha256": "d3e9a5a8c8f2adaed988922799e876eed200e56466bcc97debe56961c561a556",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d40c046cb8",
+      "samplesSha256": "9707513b1ac66c699145814cb8b7ec603979796ec4d1fb7ce0052caf34f5632c"
+    },
+    {
+      "name": "halftone-t2-skip1-op4-default1",
+      "file": "halftone-t2-skip1-op4-default1.jb2",
+      "sha256": "e26c6df9886c54722ad44e19392037a8567a15d9029f83b70788e324f734fe1a",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template2",
+        "skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4b4600060",
+      "samplesSha256": "44e28d87812603b505f7a728a8b04738eb0f8273ca4d56c26f0651e5dab6e097"
+    },
+    {
+      "name": "halftone-t3-skip0-op0-default0",
+      "file": "halftone-t3-skip0-op0-default0.jb2",
+      "sha256": "b8e27db7cf75d1989e9ee38bac1b065462c8df03577bef87ecef028cf4d12ee4",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t3-skip0-op1-default0",
+      "file": "halftone-t3-skip0-op1-default0.jb2",
+      "sha256": "f405c1548b9357230ae501fd395cdb4dc3fd0fb92ed4a8044bc47d958860b05c",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t3-skip0-op2-default0",
+      "file": "halftone-t3-skip0-op2-default0.jb2",
+      "sha256": "96bf2935a2c570d8ae2bf280e1e60c2a75d9ce45507fd773da16634ef7503be1",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4a8002a46c",
+      "samplesSha256": "46660716de40cf6949d9ccf63e1c375bf09d3463977ef1851e6dfaa90f4f3609"
+    },
+    {
+      "name": "halftone-t3-skip0-op3-default0",
+      "file": "halftone-t3-skip0-op3-default0.jb2",
+      "sha256": "05c6e4244937e12ef60a5a83a93dfc29a4041728ca39d0374dd55e18138ba086",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "4afc7ea410",
+      "samplesSha256": "c5da9921ee97b73a1af6eabc09c9dc0202d19431cf74080cb73bcde6636dd12b"
+    },
+    {
+      "name": "halftone-t3-skip0-op4-default0",
+      "file": "halftone-t3-skip0-op4-default0.jb2",
+      "sha256": "7773e229da812782833da938544a3484deca98f7d1fa16c35c0f9494ca874590",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t3-skip0-op0-default1",
+      "file": "halftone-t3-skip0-op0-default1.jb2",
+      "sha256": "c1b6b956e0da3dff6071140970c3e1eca4a1f31d2ef4f58ec013b0479bd0725a",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t3-skip0-op1-default1",
+      "file": "halftone-t3-skip0-op1-default1.jb2",
+      "sha256": "1410539db4c6d07bcc65a62f6f2b116dd09455e1b7dc84d9c2e070a66c089e5a",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "fcfefe7efe",
+      "samplesSha256": "2b0cdb6d23d262a9bbe428689f8b4c99aeeb7a1694fef2d448b2021a811ff7c7"
+    },
+    {
+      "name": "halftone-t3-skip0-op2-default1",
+      "file": "halftone-t3-skip0-op2-default1.jb2",
+      "sha256": "ec0bd962ba30114e8ad7c69a55ae9516e88118cf0bf69f7fa7f5a6b51effca27",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b47efc5a92",
+      "samplesSha256": "15f0f1c895d204f1865d1ba1617e6d010133e6c57d14480b190c30395a1fb7da"
+    },
+    {
+      "name": "halftone-t3-skip0-op3-default1",
+      "file": "halftone-t3-skip0-op3-default1.jb2",
+      "sha256": "0210fbb2e38e098bf506a27143cd79be340aac5b406c4ae07c9a1242200f2c47",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b402805aee",
+      "samplesSha256": "5dafcbdcbac77bbd6bcb7177a98caa028853a5ee4ecaf1c8e9bf4b777cf61562"
+    },
+    {
+      "name": "halftone-t3-skip0-op4-default1",
+      "file": "halftone-t3-skip0-op4-default1.jb2",
+      "sha256": "cfe43552002d08bfa10175dbdf68a3248b5930148cf9d30c70f88a348d431694",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "no-skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "b46cd800d8",
+      "samplesSha256": "d7e37c2e4444dce65a2966567ae43f828efdfc5cbfa62adb54ebbe5388b72755"
+    },
+    {
+      "name": "halftone-t3-skip1-op0-default0",
+      "file": "halftone-t3-skip1-op0-default0.jb2",
+      "sha256": "976da2e47fdfa348fdcae507da18ec3961d9105dc46bd86ddd0a88f569db4af2",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator0",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "0202020202",
+      "samplesSha256": "7dfd2b6c5b422920757984cf2cbce642dca9a05207c57af24ad995b2d90fb4e9"
+    },
+    {
+      "name": "halftone-t3-skip1-op1-default0",
+      "file": "halftone-t3-skip1-op1-default0.jb2",
+      "sha256": "863a49d22a442b88761178dfb9cca64d5e1636304ec407ef92cd089998f66b7a",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator1",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "fefefefefe",
+      "samplesSha256": "34344e18168d51e4b618687837da43b4ab10f67a7338cbbeb5b048eed74c324b"
+    },
+    {
+      "name": "halftone-t3-skip1-op2-default0",
+      "file": "halftone-t3-skip1-op2-default0.jb2",
+      "sha256": "5cd6fc18dc1248b4e05886416f9252bba4cdefc6d3eddacc097d059bf38b5760",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator2",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2a060e92b2",
+      "samplesSha256": "57d94d92e9f3244ba76816c3a2d9372113c61ebb08e8a6fb183f0b9d952a5ab1"
+    },
+    {
+      "name": "halftone-t3-skip1-op3-default0",
+      "file": "halftone-t3-skip1-op3-default0.jb2",
+      "sha256": "7d0e80643cf2227c73d23b7380b4e66cabc862ce71cf22ef4333c389885869e6",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator3",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "2af2fa9246",
+      "samplesSha256": "b0181599482f870a23d36eb77f9012a65c38b3c490257a8b7108ca8b59274d9f"
+    },
+    {
+      "name": "halftone-t3-skip1-op4-default0",
+      "file": "halftone-t3-skip1-op4-default0.jb2",
+      "sha256": "ae1cd0566952730367f0cde376c5707c203b7d022f1d481281d02df8b001e176",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator4",
+        "default0"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 7,
+      "height": 5,
+      "samples": "d6b6620262",
+      "samplesSha256": "d55fa7ab9d6e6f2a96f19bcfa6efe6a8a9ea9068582e7d82ec0e0efdd2f4c2e0"
+    },
+    {
+      "name": "halftone-t3-skip1-op0-default1",
+      "file": "halftone-t3-skip1-op0-default1.jb2",
+      "sha256": "6547980c0754519f79777573d355c95a3f107e49cc1295b8ae64f501bf5bcc64",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator0",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "0000000000",
+      "samplesSha256": "8855508aade16ec573d21e6a485dfd0a7624085c1a14b5ecdd6485de0c6839a4"
+    },
+    {
+      "name": "halftone-t3-skip1-op1-default1",
+      "file": "halftone-t3-skip1-op1-default1.jb2",
+      "sha256": "611efc2a0a777d337b315120793c7414d28c4a68290f182e484fb7118abdc818",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator1",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "f4fcfcfcf8",
+      "samplesSha256": "361a512af6441c92e4650301b5d9ed671483b2684fe3887cbbb4877202c4f712"
+    },
+    {
+      "name": "halftone-t3-skip1-op2-default1",
+      "file": "halftone-t3-skip1-op2-default1.jb2",
+      "sha256": "8556bf8dafa5cbb99458cf4421cfd8f8d5671497efac6c3000e50d0adbcd9f2e",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator2",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4f8f06c4c",
+      "samplesSha256": "5de8b4a95923263fc9029a82581182abca99202ea3548f68a4c259d82be0ddc1"
+    },
+    {
+      "name": "halftone-t3-skip1-op3-default1",
+      "file": "halftone-t3-skip1-op3-default1.jb2",
+      "sha256": "2b518ef6a76d129a490e45dbafdd8274475f4b60c2fc234c5edbc3c60c2d86bd",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator3",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d40c046cb8",
+      "samplesSha256": "9707513b1ac66c699145814cb8b7ec603979796ec4d1fb7ce0052caf34f5632c"
+    },
+    {
+      "name": "halftone-t3-skip1-op4-default1",
+      "file": "halftone-t3-skip1-op4-default1.jb2",
+      "sha256": "dcf4215e6bf54029e55789fe4cfae8d496f0f009fadba4a3c13b3e992d38d209",
+      "features": [
+        "halftone",
+        "arithmetic",
+        "template3",
+        "skip",
+        "operator4",
+        "default1"
+      ],
+      "requiredProof": "normative-vector",
+      "oracleLimitation": "T.88 6.6.5/7.4.5.1 HDEFPIXEL=1; libjbig2dec memset1 bug, all corresponding default0 cases compare independently",
+      "width": 7,
+      "height": 5,
+      "samples": "d4b4600060",
+      "samplesSha256": "44e28d87812603b505f7a728a8b04738eb0f8273ca4d56c26f0651e5dab6e097"
+    },
+    {
+      "name": "annex-h-page1",
+      "file": "annex-h-page1.jb2",
+      "sha256": "307940777d8c83b3af03aa03a35ffd575fc36e043fa4b904e01de833169e70e4",
+      "features": [
+        "annex-h",
+        "symbols",
+        "huffman",
+        "halftone"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 64,
+      "height": 56,
+      "samplesSha256": "d806f2e73907d03b1defbb7afadcee5962d80a009a844d3170d8b3f8f446a2fd"
+    },
+    {
+      "name": "annex-h-globals1",
+      "file": "annex-h-globals1.jb2",
+      "sha256": "5e723915ac34478dd08c578750dd892c30994776dc28861350d313eb1ce9d916",
+      "features": [
+        "annex-h",
+        "globals"
+      ],
+      "requiredProof": "libjbig2dec",
+      "globals": "annex-h-globals1.globals",
+      "globalsSha256": "35ddac7a1906657ed3c5fe35c2559ace2956a4f4ebc1e1998b9879b92fb9b302",
+      "width": 64,
+      "height": 56,
+      "samplesSha256": "d806f2e73907d03b1defbb7afadcee5962d80a009a844d3170d8b3f8f446a2fd"
+    },
+    {
+      "name": "annex-h-page2",
+      "file": "annex-h-page2.jb2",
+      "sha256": "d55cd353d0585ed07a3e8c4778b237616cf5cc131bb40e499dfade6b8d279469",
+      "features": [
+        "annex-h",
+        "symbols",
+        "arithmetic",
+        "halftone"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 64,
+      "height": 56,
+      "samplesSha256": "d806f2e73907d03b1defbb7afadcee5962d80a009a844d3170d8b3f8f446a2fd"
+    },
+    {
+      "name": "annex-h-globals2",
+      "file": "annex-h-globals2.jb2",
+      "sha256": "47aeef6d4e8f545b18b4677d1884b36fa60df17c18cddd5d3834597c20fe890a",
+      "features": [
+        "annex-h",
+        "globals"
+      ],
+      "requiredProof": "libjbig2dec",
+      "globals": "annex-h-globals2.globals",
+      "globalsSha256": "35ddac7a1906657ed3c5fe35c2559ace2956a4f4ebc1e1998b9879b92fb9b302",
+      "width": 64,
+      "height": 56,
+      "samplesSha256": "d806f2e73907d03b1defbb7afadcee5962d80a009a844d3170d8b3f8f446a2fd"
+    },
+    {
+      "name": "annex-h-page3",
+      "file": "annex-h-page3.jb2",
+      "sha256": "1cdd2d55c1ceec9854663385d65b28c70baa6d0604e245d840385e8264a72753",
+      "features": [
+        "annex-h",
+        "symbols",
+        "arithmetic",
+        "refinement"
+      ],
+      "requiredProof": "libjbig2dec",
+      "width": 37,
+      "height": 8,
+      "samplesSha256": "e3695c570cb32d63f6eed2d33c883d11ea448e2ff334f8763051c8a055eb0f20"
+    },
+    {
+      "name": "annex-h-globals3",
+      "file": "annex-h-globals3.jb2",
+      "sha256": "5f834a2e88f4b26b327dc558a0049ac0ad851209bd0b4d87a9367304cac9ad09",
+      "features": [
+        "annex-h",
+        "globals"
+      ],
+      "requiredProof": "libjbig2dec",
+      "globals": "annex-h-globals3.globals",
+      "globalsSha256": "35ddac7a1906657ed3c5fe35c2559ace2956a4f4ebc1e1998b9879b92fb9b302",
+      "width": 37,
+      "height": 8,
+      "samplesSha256": "e3695c570cb32d63f6eed2d33c883d11ea448e2ff334f8763051c8a055eb0f20"
+    }
+  ]
+}

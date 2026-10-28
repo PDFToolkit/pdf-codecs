@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "source": "pdfjs-jbig2.js",
+      "url": "https://raw.githubusercontent.com/mozilla/pdf.js/ce87167432819f85df49b6b16c7a78556e9a4ee0/src/core/jbig2.js",
+      "revision": "ce87167432819f85df49b6b16c7a78556e9a4ee0",
+      "sha256": "356b19c79dd7f050b88fcac8a2bdc0c9afaa244d8ababd1fe48599533d0c4402",
+      "bytes": 71278,
+      "license": "Apache-2.0"
+    },
+    {
+      "source": "jbig2arith.cc",
+      "url": "https://raw.githubusercontent.com/agl/jbig2enc/4553595aa094cad7d55c4efc9657ea31db23c742/src/jbig2arith.cc",
+      "revision": "4553595aa094cad7d55c4efc9657ea31db23c742",
+      "sha256": "16b57c36cfe1406db8d61206c8fc880f76c47bf0369357cce111f0b0bf2611dd",
+      "bytes": 21949,
+      "license": "Apache-2.0, external test tooling"
+    },
+    {
+      "source": "jbig2arith.h",
+      "url": "https://raw.githubusercontent.com/agl/jbig2enc/4553595aa094cad7d55c4efc9657ea31db23c742/src/jbig2arith.h",
+      "revision": "4553595aa094cad7d55c4efc9657ea31db23c742",
+      "sha256": "6ce68f4855624ef023d95563b3e89eab351a3c1d773a68d258ecc046be1d696f",
+      "bytes": 8006,
+      "license": "Apache-2.0, external test tooling"
+    },
+    {
+      "source": "t88-2018.pdf",
+      "url": "https://www.itu.int/rec/T-REC-T.88-201808-I/en",
+      "revision": "T.88 (08/2018)",
+      "sha256": "dff16153d2b959d78e0018bfc0a054bd4ba136b0a156021b03e4743bfa6af2d6",
+      "bytes": 4560796,
+      "license": "ITU publication; not distributed in this package"
+    },
+    {
+      "source": "PDFToolkit Reader CcittFax row/code algorithms",
+      "url": "https://github.com/PDFToolkit/pdf-reader",
+      "revision": "bf7b2eb041b7e4dad046e8c094d1dad768f85b8e",
+      "license": "MIT",
+      "copyright": "Copyright (c) 2026 Mathias STRASSER",
+      "adaptation": "Standalone MMR-only objects without Reader dependency; T.88 prohibits T.6 extension modes."
+    }
+  ],
+  "normativeReference": "T.88 Annex H.1 numerical sequence, printed129\u2013130/physical141\u2013142",
+  "productionSourceCopies": [
+    "PDF.js algorithm adaptation",
+    "PDFToolkit Reader MMR algorithm adaptation"
+  ],
+  "notBundled": [
+    "libjbig2dec AGPL implementation",
+    "ITU specification/sample-software archive",
+    "jbig2enc external test encoder"
+  ]
+}

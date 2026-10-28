@@ -1,0 +1,15 @@
+JBIG2 decoding algorithms and context layouts were reviewed and adapted from
+Mozilla PDF.js at ce87167432819f85df49b6b16c7a78556e9a4ee0:
+Copyright 2012 Mozilla Foundation
+Licensed under the Apache License, Version 2.0 (the "License").
+See PDFJS-LICENSE and provenance.json.
+
+MMR row and code algorithms in MmrBits, MmrCodes, MmrRow and MmrRowReader were
+adapted from PDFToolkit Reader at bf7b2eb041b7e4dad046e8c094d1dad768f85b8e:
+Copyright (c) 2026 Mathias STRASSER
+Licensed under the MIT License. See READER-LICENSE.
+
+The PHP implementation uses explicit objects, bounded allocations and typed
+failures. Neither PDF.js page rendering nor the external native validation
+programs are included in production PHP. Fixture provenance separately records
+the test-only encoder and normative numerical sequences.
