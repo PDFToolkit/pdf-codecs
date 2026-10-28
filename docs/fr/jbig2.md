@@ -1,5 +1,7 @@
 # Décodage JBIG2
 
+[English](../jbig2.md) | Français
+
 `PDFToolkit\Codecs\Jbig2\Jbig2Decoder` implémente `Decoder` pour une image monochrome. Il accepte les segments embarqués PDF, des segments globaux facultatifs déjà décodés, ainsi que les fichiers T.88 d'une seule page en organisation séquentielle ou à accès aléatoire. Le résultat contient un composant Gray non signé de 1 bit, bit fort en premier, avec des lignes alignées sur un octet : **0 est noir, 1 est blanc**. Les bits inutilisés du dernier octet de chaque ligne valent zéro. La polarité interne T.88 est inversée uniquement à la sortie publique.
 
 ```php

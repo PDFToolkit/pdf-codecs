@@ -5,9 +5,7 @@
     "license": "Apache-2.0",
     "require": {
         "php": "^8.3",
-        "php-64bit": "*",
-        "ext-ctype": "*",
-        "ext-zlib": "*"
+        "php-64bit": "*"
     },
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.0",

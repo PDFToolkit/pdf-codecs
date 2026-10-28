@@ -1,0 +1,20 @@
+PDFToolkit image codecs
+Copyright 2026 Mathias STRASSER and contributors
+
+This software includes algorithms adapted from Mozilla PDF.js under the
+Apache License, Version 2.0:
+- JPEG progressive entropy decoding: Copyright 2014 Mozilla Foundation.
+- JPEG 2000, MQ arithmetic and JBIG2 decoding: Copyright 2012 Mozilla Foundation.
+
+Exact upstream revisions, source hashes, original notices, licence copies and
+adaptation boundaries are retained in the resources directories for each codec.
+The PHP implementations use explicit objects, per-request state, typed failures
+and bounded allocations. See the corresponding codec guides for implemented
+mechanisms and independently validated cases.
+
+Independent validation programs and fixtures retain their own provenance and
+notices. Development oracles are not included as production dependencies.
+
+The JBIG2 MMR objects also adapt MIT-licensed PDFToolkit Reader code:
+Copyright (c) 2026 Mathias STRASSER.
+The complete permission notice is retained in resources/jbig2/READER-LICENSE.

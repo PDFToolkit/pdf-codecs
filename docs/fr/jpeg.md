@@ -1,5 +1,7 @@
 # JPEG / DCTDecode PDF
 
+[English](../jpeg.md) | Français
+
 `PDFToolkit\Codecs\Jpeg\JpegDecoder` décode les processus DCT Huffman à huit bits utilisés par PDF : séquentiel de base (SOF0), séquentiel étendu (SOF1) et progressif (SOF2). Il n'accède pas aux fichiers et n'exécute aucun processus. Chaque appel possède son analyseur, son historique de scans, ses tables, ses coefficients et ses budgets.
 
 ```php

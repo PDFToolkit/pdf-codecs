@@ -1,5 +1,7 @@
 # JBIG2 decoding
 
+English | [Français](fr/jbig2.md)
+
 `PDFToolkit\Codecs\Jbig2\Jbig2Decoder` implements `Decoder` for a single bilevel image. It accepts PDF embedded segment streams, optional already-decoded global segments, and single-page sequential/random-access T.88 files. It returns one unsigned, one-bit Gray component, MSB first with byte-aligned rows: **0 is black, 1 is white**. Unused low bits in the last byte of each row are zero. The internal T.88 bitmap convention is reversed only at the public output boundary.
 
 ```php

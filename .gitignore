@@ -2,3 +2,5 @@
 /.cache/
 /_build/
 /.phpunit.cache/
+__pycache__/
+*.pyc
