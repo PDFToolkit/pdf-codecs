@@ -1,0 +1,14 @@
+{
+  "project": "Mozilla PDF.js",
+  "revision": "24a63a4d488d4fe26c2a5ca32216ac9698d0de59",
+  "source": "https://github.com/mozilla/pdf.js/blob/24a63a4d488d4fe26c2a5ca32216ac9698d0de59/src/core/jpg.js",
+  "license": "Apache-2.0",
+  "notice": "Copyright 2014 Mozilla Foundation",
+  "adapted": ["src/Jpeg/JpegScan.php"],
+  "scope": "Sequential and progressive entropy algorithms reviewed against decodeScan; refactored into objects with canonical tables, packed coefficients, strict markers, scan history and budgets. No PDF.js rendering/IDCT/error recovery was ported.",
+  "normative": [
+    {"document": "ITU T.81", "url": "https://www.w3.org/Graphics/JPEG/itu-t81.pdf", "sections": ["A.3.3", "B", "C", "F", "G"]},
+    {"document": "ISO 32000-2:2020 corrected", "section": "7.4.8"},
+    {"document": "Adobe Technical Note 5116", "url": "https://pdfa.org/norm-refs/5116.DCT_Filter.pdf", "sections": ["6", "13", "15", "18"]}
+  ]
+}

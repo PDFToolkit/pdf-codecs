@@ -1,0 +1,9 @@
+JPEG progressive entropy algorithms were reviewed and adapted from Mozilla PDF.js:
+Copyright 2014 Mozilla Foundation
+Licensed under the Apache License, Version 2.0 (the "License").
+See PDFJS-LICENSE and provenance.json.
+
+The implementation is organized into independent PHP objects with strict marker,
+scan-order and resource checks. It does not include PDF.js rendering, colour
+conversion, error recovery, resizing or IDCT code. Its inverse transform follows
+the separable mathematical definition in ITU T.81 Annex A.3.3.

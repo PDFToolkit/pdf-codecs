@@ -1,0 +1,316 @@
+{
+  "generator": {
+    "Pillow": "13.0.0",
+    "libjpeg": "6.2",
+    "jpeglib": "1.0.2",
+    "IJG": "6b"
+  },
+  "cases": [
+    {
+      "id": "l-sequential-s0-r0",
+      "path": "l-sequential-s0-r0.jpg",
+      "mode": "L",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 0,
+      "restart": 0,
+      "sha256": "5936fb9ddc0a3065f04f1417f60f0a5e3333d72144a971a2fcf49d33bcdfefe8"
+    },
+    {
+      "id": "l-sequential-s0-r2",
+      "path": "l-sequential-s0-r2.jpg",
+      "mode": "L",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 0,
+      "restart": 2,
+      "sha256": "02d9137c3cdc3128724ac0fb5f7b5cd4ea71f26d2df07ce4b27fc179cd79e0cf"
+    },
+    {
+      "id": "l-progressive-s0-r0",
+      "path": "l-progressive-s0-r0.jpg",
+      "mode": "L",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 0,
+      "restart": 0,
+      "sha256": "22a89f91367d8df00fa263c5cc3c3f66c7c27413dcf83b9853a4e9506971f172"
+    },
+    {
+      "id": "l-progressive-s0-r2",
+      "path": "l-progressive-s0-r2.jpg",
+      "mode": "L",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 0,
+      "restart": 2,
+      "sha256": "b26ff46309226d4b4d2de6baf0e191fb1c1142f0b139b239919dacbb6e623e40"
+    },
+    {
+      "id": "rgb-sequential-s0-r0",
+      "path": "rgb-sequential-s0-r0.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 0,
+      "restart": 0,
+      "sha256": "b8890b5423ac3e5f5deaeec0bb48791d25247767a69798f5066b796b8f77d2a3"
+    },
+    {
+      "id": "rgb-sequential-s0-r2",
+      "path": "rgb-sequential-s0-r2.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 0,
+      "restart": 2,
+      "sha256": "4bb0d0d96fbee32d1a6da6c28c0f15c2a4d73cbc6c896e881536015a580b3ec5"
+    },
+    {
+      "id": "rgb-sequential-s1-r0",
+      "path": "rgb-sequential-s1-r0.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 1,
+      "restart": 0,
+      "sha256": "ed43bdcb4683b04349a96f7972545f8236ae17bc04032328187bcd8acb67ac85"
+    },
+    {
+      "id": "rgb-sequential-s1-r2",
+      "path": "rgb-sequential-s1-r2.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 1,
+      "restart": 2,
+      "sha256": "82cbf45aa77ecc0adfc19954fb4190feb8fbb5ea4a05160ecb478d9c0c343e08"
+    },
+    {
+      "id": "rgb-sequential-s2-r0",
+      "path": "rgb-sequential-s2-r0.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 2,
+      "restart": 0,
+      "sha256": "6eb3a1c3f6613ddb3702348d279201f815f3c8fe416ebffb43e46f816ae2df60"
+    },
+    {
+      "id": "rgb-sequential-s2-r2",
+      "path": "rgb-sequential-s2-r2.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 2,
+      "restart": 2,
+      "sha256": "3dee29850d0b5e1ca3fe48849f9046f4e99d9d2ffd3c0e541f2cac2bc477b2ef"
+    },
+    {
+      "id": "rgb-progressive-s0-r0",
+      "path": "rgb-progressive-s0-r0.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 0,
+      "restart": 0,
+      "sha256": "aa9e3db5257b9518e2b2a6e4eaa76b3eab6439b5bfc22762998b5a0d5c07bb17"
+    },
+    {
+      "id": "rgb-progressive-s0-r2",
+      "path": "rgb-progressive-s0-r2.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 0,
+      "restart": 2,
+      "sha256": "0f1c49551edf54f91dcc5663a394c60738c0bfb4473d975f4ce1b5836d4f9af8"
+    },
+    {
+      "id": "rgb-progressive-s1-r0",
+      "path": "rgb-progressive-s1-r0.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 1,
+      "restart": 0,
+      "sha256": "58f07eed7a12f928167cdf21cf7deff1702b1adc81c98098764d33775bee839d"
+    },
+    {
+      "id": "rgb-progressive-s1-r2",
+      "path": "rgb-progressive-s1-r2.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 1,
+      "restart": 2,
+      "sha256": "a97aaa863286ba40f94cbbb8ea2202b0dec1193c54c088a5f8f6692b4bfb39ab"
+    },
+    {
+      "id": "rgb-progressive-s2-r0",
+      "path": "rgb-progressive-s2-r0.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 2,
+      "restart": 0,
+      "sha256": "810681e931d91e35bb430b6a5d6fd0fb0c3544ed41f0df4117b95534cfc3ca23"
+    },
+    {
+      "id": "rgb-progressive-s2-r2",
+      "path": "rgb-progressive-s2-r2.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 2,
+      "restart": 2,
+      "sha256": "9652eb3081bb2a3687cbc3b210d0a3ae3f141e5d4c4ca95fa532ff264b53df77"
+    },
+    {
+      "id": "cmyk-sequential-s0-r0",
+      "path": "cmyk-sequential-s0-r0.jpg",
+      "mode": "CMYK",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 0,
+      "restart": 0,
+      "sha256": "f575a5a7805b0dd4f831816bb57b2d35a342ce291f977a8a5428bbaa63bc6c4f"
+    },
+    {
+      "id": "cmyk-sequential-s0-r2",
+      "path": "cmyk-sequential-s0-r2.jpg",
+      "mode": "CMYK",
+      "width": 37,
+      "height": 29,
+      "progressive": false,
+      "sampling": 0,
+      "restart": 2,
+      "sha256": "e8b576f2cb1892dde0abf0043d9a3dd3b821688e824868ea70800b2c1e9ad653"
+    },
+    {
+      "id": "cmyk-progressive-s0-r0",
+      "path": "cmyk-progressive-s0-r0.jpg",
+      "mode": "CMYK",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 0,
+      "restart": 0,
+      "sha256": "a0114e94796e715415191c977833fb430a0d94b00d6edd23f6ddf7c8116a035e"
+    },
+    {
+      "id": "cmyk-progressive-s0-r2",
+      "path": "cmyk-progressive-s0-r2.jpg",
+      "mode": "CMYK",
+      "width": 37,
+      "height": 29,
+      "progressive": true,
+      "sampling": 0,
+      "restart": 2,
+      "sha256": "83b1835523353755f12975f2923594106d260905a65229844aeeb90cabaa685d"
+    },
+    {
+      "id": "rgb-adobe-zero",
+      "path": "rgb-adobe-zero.jpg",
+      "mode": "RGB",
+      "width": 17,
+      "height": 13,
+      "sampling": 0,
+      "adobe": 0,
+      "sha256": "e965bd670f6fedc081ee3558932bdfb644164031d0525294f38808adf322c4ec"
+    },
+    {
+      "id": "ycck-adobe-two",
+      "path": "ycck-adobe-two.jpg",
+      "mode": "CMYK",
+      "width": 17,
+      "height": 13,
+      "sampling": 0,
+      "adobe": 2,
+      "sha256": "fe104be593455b4fe0ced6f7b4556be379516faffec3defeaf23821f58008517"
+    },
+    {
+      "id": "rgb-separate-scans",
+      "path": "rgb-separate-scans.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "sampling": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "75abcd60c449374c83f55f037b7f236c2938140bfce67a52019937d36074bf07"
+    },
+    {
+      "id": "rgb-411",
+      "path": "rgb-411.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "sampling": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "b94aab5279f7dbda679c6159f715491d525a928523983a8e7f2d18f400dd5621"
+    },
+    {
+      "id": "rgb-vertical",
+      "path": "rgb-vertical.jpg",
+      "mode": "RGB",
+      "width": 37,
+      "height": 29,
+      "sampling": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "sha256": "0c654f9709987676722e7ae550de39a54597e051e6592d7c67b5648209ebe45b"
+    }
+  ]
+}
