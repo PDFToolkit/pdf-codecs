@@ -4,6 +4,11 @@
 
 ## Non publié
 
+## 0.1.1 - 2026-11-09
+
+- Mettre à jour la dépendance de développement verrouillée `symfony/filesystem` vers 7.4.23 pour corriger [GHSA-6prc-h956-hxjq](https://github.com/symfony/symfony/security/advisories/GHSA-6prc-h956-hxjq) dans l’outillage de style du code.
+- Conserver le code de production, les API publiques, les exigences PHP et les versions et références de tous les autres packages verrouillés.
+
 ## 0.1.0 - 2026-10-28
 
 - Introduire le package distinct et optionnel `pdftoolkit/pdf-codecs` pour PHP 8.3+ sur 64 bits. Ses dépendances de production ne comprennent ni core/Reader PDFToolkit, ni programme natif, ni extension d’image.

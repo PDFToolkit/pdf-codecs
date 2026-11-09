@@ -4,6 +4,11 @@ English | [Français](CHANGELOG.fr.md)
 
 ## Unreleased
 
+## 0.1.1 - 2026-11-09
+
+- Update the locked development dependency `symfony/filesystem` to 7.4.23, addressing [GHSA-6prc-h956-hxjq](https://github.com/symfony/symfony/security/advisories/GHSA-6prc-h956-hxjq) in the code-style toolchain.
+- Preserve production code, public APIs, PHP requirements and every other locked package version and source reference.
+
 ## 0.1.0 - 2026-10-28
 
 - Introduce the independent optional `pdftoolkit/pdf-codecs` package for 64-bit PHP 8.3+. Production dependencies contain neither PDFToolkit core/Reader nor native programs or image extensions.
