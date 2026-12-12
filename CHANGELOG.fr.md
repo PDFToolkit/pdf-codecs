@@ -8,6 +8,7 @@
 
 - Accepter les segments JPEG Adobe APP14 qui portent des octets d’application après leurs douze octets définis, tels que des éditeurs d’images les écrivent pour les fichiers progressifs. La transformation reste lue à sa position définie et conserve sa priorité. Ces images étaient auparavant rejetées comme malformées ; un segment trop court pour contenir la transformation reste malformé.
 - Ajouter un fichier RGB encodé indépendamment, avec un segment APP14 allongé, aux comparaisons exactes de coefficients IJG et d’échantillons Poppler, ainsi que des régressions unitaires pour les segments allongés, tronqués et contradictoires. Les API publiques, les limites et toutes les autres règles de décodage sont inchangées.
+- Construire l’oracle OpenJPEG épinglé à partir de sa seule bibliothèque statique. Les exécutables de codec, inutilisés, se liaient aux fichiers de développement PNG, TIFF et LCMS2 de l’hôte, ce qui faisait dépendre cette construction de test de l’image hôte. L’oracle lui-même est inchangé.
 
 ## 0.1.1 - 2026-11-09
 

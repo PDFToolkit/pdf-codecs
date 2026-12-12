@@ -8,6 +8,7 @@ English | [Français](CHANGELOG.fr.md)
 
 - Accept JPEG Adobe APP14 segments that carry application bytes after their twelve defined bytes, as image editors write them for progressive files. The transform is still read from its defined position and keeps its precedence. These images were previously rejected as malformed; a segment too short to hold the transform remains malformed.
 - Add an independently encoded RGB fixture with an extended APP14 segment to the exact IJG coefficient and Poppler sample comparisons, and unit regressions for extended, truncated and conflicting segments. Public APIs, limits and every other decoding rule are unchanged.
+- Build the pinned OpenJPEG oracle from its static library alone. The unused codec executables linked the host's PNG, TIFF and LCMS2 development files, which made this test-only build depend on the host image. The oracle itself is unchanged.
 
 ## 0.1.1 - 2026-11-09
 

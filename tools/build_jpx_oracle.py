@@ -29,7 +29,9 @@ class JpxOracleBuild:
             raise ValueError('OpenJPEG checkout does not match the pinned revision')
         if subprocess.check_output(['git', '-C', str(self.source), 'status', '--porcelain'], text=True).strip():
             raise ValueError('OpenJPEG oracle source has local changes')
-        self.run('cmake', '-S', self.source, '-B', self.build, '-DBUILD_CODEC=ON', '-DBUILD_SHARED_LIBS=OFF', '-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release')
+        # The driver links the static library alone. The codec executables would also link whichever PNG, TIFF
+        # and LCMS2 development files the host exposes, so a host library change could break this build.
+        self.run('cmake', '-S', self.source, '-B', self.build, '-DBUILD_CODEC=OFF', '-DBUILD_SHARED_LIBS=OFF', '-DBUILD_TESTING=OFF', '-DCMAKE_BUILD_TYPE=Release')
         self.run('cmake', '--build', self.build, '--parallel', '2')
         driver = self.root / 'tools/jpx_oracle.c'
         binary = self.output / 'jpx-oracle'
