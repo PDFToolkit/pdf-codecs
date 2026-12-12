@@ -4,6 +4,11 @@
 
 ## Non publié
 
+## 0.1.2 - 2026-12-12
+
+- Accepter les segments JPEG Adobe APP14 qui portent des octets d’application après leurs douze octets définis, tels que des éditeurs d’images les écrivent pour les fichiers progressifs. La transformation reste lue à sa position définie et conserve sa priorité. Ces images étaient auparavant rejetées comme malformées ; un segment trop court pour contenir la transformation reste malformé.
+- Ajouter un fichier RGB encodé indépendamment, avec un segment APP14 allongé, aux comparaisons exactes de coefficients IJG et d’échantillons Poppler, ainsi que des régressions unitaires pour les segments allongés, tronqués et contradictoires. Les API publiques, les limites et toutes les autres règles de décodage sont inchangées.
+
 ## 0.1.1 - 2026-11-09
 
 - Mettre à jour la dépendance de développement verrouillée `symfony/filesystem` vers 7.4.23 pour corriger [GHSA-6prc-h956-hxjq](https://github.com/symfony/symfony/security/advisories/GHSA-6prc-h956-hxjq) dans l’outillage de style du code.
