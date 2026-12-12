@@ -286,7 +286,8 @@ final class JpegSession
         $this->budget->work($length);
         $bytes = $this->input->take($length);
         if ($marker === 0xee && str_starts_with($bytes, 'Adobe')) {
-            if ($length !== 12) {
+            // Encoders append application bytes after the transform; only a segment too short to hold it is invalid.
+            if ($length < 12) {
                 throw new MalformedImage('Invalid Adobe JPEG marker length.');
             }
             $transform = ord($bytes[11]);

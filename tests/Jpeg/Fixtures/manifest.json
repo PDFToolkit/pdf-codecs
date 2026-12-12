@@ -247,6 +247,18 @@
       "sha256": "fe104be593455b4fe0ced6f7b4556be379516faffec3defeaf23821f58008517"
     },
     {
+      "id": "rgb-adobe-extended",
+      "path": "rgb-adobe-extended.jpg",
+      "mode": "RGB",
+      "width": 17,
+      "height": 13,
+      "progressive": true,
+      "sampling": 0,
+      "adobe": 0,
+      "adobeBytes": 36,
+      "sha256": "b610cd8f8fa11b8b10b5b8176d38fde37be19740ceb576e738a293bebdf79308"
+    },
+    {
       "id": "rgb-separate-scans",
       "path": "rgb-separate-scans.jpg",
       "mode": "RGB",

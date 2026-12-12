@@ -104,9 +104,10 @@ final class FixtureFactory
         return $bytes;
     }
 
-    public function adobe(int $transform): string
+    /** $extension holds application bytes that some encoders append after the transform. */
+    public function adobe(int $transform, string $extension = ''): string
     {
-        return $this->segment(0xee, 'Adobe' . "\0\x64\0\0\0\0" . chr($transform));
+        return $this->segment(0xee, 'Adobe' . "\0\x64\0\0\0\0" . chr($transform) . $extension);
     }
 
     public function icc(int $sequence, int $count, string $bytes): string

@@ -58,6 +58,28 @@ final class JpegDecoderTest extends TestCase
         }
     }
 
+    public function testApplicationBytesAfterTheAdobeTransformDoNotChangeItsMeaning(): void
+    {
+        $factory = new FixtureFactory();
+        $decoder = new JpegDecoder();
+        // Twenty-four trailing bytes, as written after the transform by encoders that record progressive scan positions.
+        $extension = "\3\0" . str_repeat("\0\0\x45\x4a", 5) . "\1\2";
+        foreach ([[[100, 150, 200], 0], [[100, 150, 200], 1], [[100, 150, 200, 17], 0], [[100, 150, 200, 17], 2]] as [$values, $transform]) {
+            $standard = $factory->constant($values, $transform);
+            $extended = $factory->replaceSegment($standard, 0xee, $factory->adobe($transform, $extension));
+            self::assertSame(strlen($standard) + 24, strlen($extended));
+            // An opposite request parameter proves that the extended marker, not a default, selects the transform.
+            foreach ([null, 0, 1] as $parameter) {
+                $expected = $decoder->decode(new DecodeRequest(Codec::Jpeg, $standard, $parameter));
+                $actual = $decoder->decode(new DecodeRequest(Codec::Jpeg, $extended, $parameter));
+                self::assertSame($expected->color->space, $actual->color->space);
+                self::assertSame(array_map(static fn ($p) => $p->bytes, $expected->components), array_map(static fn ($p) => $p->bytes, $actual->components));
+            }
+        }
+        $rgb = $decoder->decode(new DecodeRequest(Codec::Jpeg, $factory->replaceSegment($factory->constant([100, 150, 200], 0), 0xee, $factory->adobe(0, 'x')), 1));
+        self::assertSame([100, 150, 200], array_map(static fn ($p) => $p->sample(0, 0), $rgb->components), 'One extra byte is enough to exercise the extension.');
+    }
+
     public function testJfifAndComponentIdentifiersDoNotOverridePdfPolicy(): void
     {
         $factory = new FixtureFactory();
@@ -177,6 +199,8 @@ final class JpegDecoderTest extends TestCase
         yield 'sequential spectral start' => [$f->replaceSegment($jpeg, 0xda, $f->segment(0xda, "\1\1\0\1\x3f\0"))];
         yield 'conflicting Adobe' => [$f->beforeFrame($f->constant([80, 120, 160], 0), $f->adobe(1))];
         yield 'inconsistent Adobe' => [$f->constant([80], 2)];
+        yield 'Adobe without its transform byte' => [$f->replaceSegment($f->constant([80, 120, 160], 0), 0xee, $f->segment(0xee, "Adobe\0\x64\0\0\0\0"))];
+        yield 'conflicting extended Adobe' => [$f->beforeFrame($f->constant([80, 120, 160], 0), $f->adobe(1, 'extension'))];
         yield 'missing ICC' => [$f->beforeFrame($jpeg, $f->icc(1, 2, 'one'))];
         yield 'duplicate ICC' => [$f->beforeFrame($jpeg, $f->icc(1, 2, 'one') . $f->icc(1, 2, 'two'))];
         $restart = file_get_contents(__DIR__ . '/Fixtures/rgb-progressive-s2-r2.jpg');

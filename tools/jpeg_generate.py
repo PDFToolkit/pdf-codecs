@@ -38,6 +38,21 @@ for mode, options, name in (
     manifest['cases'].append({'id': name, 'path': path.name, 'mode': mode, 'width': 17, 'height': 13,
                               'sampling': 0, 'adobe': 0 if mode == 'RGB' else 2,
                               'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
+# Image editors append application bytes after APP14's twelve defined bytes. The
+# RGB-coded samples must still be read with transform 0, not as a default YCbCr image.
+image = Image.frombytes('RGB', (17, 13), bytes((x * (7 + c * 3) + y * (11 + c * 7) + c * 53) % 256 for y in range(13) for x in range(17) for c in range(3)))
+path = OUT / 'rgb-adobe-extended.jpg'
+image.save(path, format='JPEG', quality=89, subsampling=0, progressive=True, keep_rgb=True)
+data = bytearray(path.read_bytes())
+offset = data.index(b'Adobe')
+assert data[offset - 2:offset] == b'\x00\x0e' and data[offset + 11] == 0
+extension = bytes((index * 37 + 11) % 256 for index in range(24))
+data[offset - 2:offset] = (14 + len(extension)).to_bytes(2, 'big')
+data[offset + 12:offset + 12] = extension
+path.write_bytes(data)
+manifest['cases'].append({'id': 'rgb-adobe-extended', 'path': path.name, 'mode': 'RGB', 'width': 17, 'height': 13,
+                          'progressive': True, 'sampling': 0, 'adobe': 0, 'adobeBytes': 12 + len(extension),
+                          'sha256': hashlib.sha256(path.read_bytes()).hexdigest()})
 # Non-interleaved sequential scans and less common integral sampling factors.
 import jpeglib
 import numpy as np
